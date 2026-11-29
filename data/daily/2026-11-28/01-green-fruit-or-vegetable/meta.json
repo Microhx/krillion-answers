@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a green fruit or vegetable",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 8341,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 8088,
+    "rare": 215,
+    "schooler": 26,
+    "plankton": 11
+  }
+}

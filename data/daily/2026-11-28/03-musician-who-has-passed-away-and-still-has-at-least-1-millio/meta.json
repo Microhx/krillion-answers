@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify",
+  "category": "People & Entertainment",
+  "round": 3,
+  "answers": 2082,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 1677,
+    "rare": 357,
+    "schooler": 44,
+    "plankton": 3
+  }
+}

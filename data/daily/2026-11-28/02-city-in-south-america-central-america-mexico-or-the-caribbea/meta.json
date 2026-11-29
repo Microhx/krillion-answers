@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 46675,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 46406,
+    "rare": 243,
+    "schooler": 21,
+    "plankton": 4
+  }
+}

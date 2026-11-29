@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a live-action movie released in the 2010s (1,000+ IMDb votes)",
+  "category": "People & Entertainment",
+  "round": 2,
+  "answers": 15762,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 14439,
+    "rare": 1200,
+    "schooler": 114,
+    "plankton": 8
+  }
+}

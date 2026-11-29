@@ -9,9 +9,18 @@
  * Override the database name with KRILLION_D1_NAME.
  */
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import {
+  mkdirSync,
+  writeFileSync,
+  rmSync,
+  createReadStream,
+  createWriteStream,
+  statSync,
+} from 'node:fs';
 import { createHash } from 'node:crypto';
-import { gzipSync } from 'node:zlib';
+import { createGzip } from 'node:zlib';
+import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -129,17 +138,31 @@ rmSync(DATA, { recursive: true, force: true });
 mkdirSync(join(DATA, 'daily'), { recursive: true });
 
 // 1. Machine-readable flat files.
-const jsonl = rows.map((row) => JSON.stringify(row)).join('\n') + '\n';
-const jsonlGz = gzipSync(Buffer.from(jsonl), { level: 9 });
-writeFileSync(join(DATA, 'krillion-answers.jsonl.gz'), jsonlGz);
+// Streamed: a full export can exceed the maximum string length V8 allows.
+async function writeGzip(path, makeChunks) {
+  await pipeline(
+    Readable.from(makeChunks(), { objectMode: false }),
+    createGzip({ level: 9 }),
+    createWriteStream(path),
+  );
+}
+
+await writeGzip(join(DATA, 'krillion-answers.jsonl.gz'), function* jsonlChunks() {
+  for (const row of rows) yield `${JSON.stringify(row)}\n`;
+});
 
 const columns = ['mode', 'game_id', 'round', 'prompt', 'category', 'answer', 'tier', 'score'];
 if (WITH_QUIPS) columns.push('quip');
-const csv = [columns.join(',')]
-  .concat(rows.map((row) => columns.map((key) => csvCell(row[key])).join(',')))
-  .join('\n') + '\n';
-const csvGz = gzipSync(Buffer.from(csv), { level: 9 });
-writeFileSync(join(DATA, 'krillion-answers.csv.gz'), csvGz);
+await writeGzip(join(DATA, 'krillion-answers.csv.gz'), function* csvChunks() {
+  yield `${columns.join(',')}\n`;
+  for (const row of rows) yield `${columns.map((key) => csvCell(row[key])).join(',')}\n`;
+});
+
+async function fileInfo(path) {
+  const hash = createHash('sha256');
+  for await (const chunk of createReadStream(path)) hash.update(chunk);
+  return { bytes: statSync(path).size, sha256: hash.digest('hex') };
+}
 
 writeFileSync(
   join(DATA, 'prompts.csv'),
@@ -244,6 +267,8 @@ for (const [key, group] of groups) {
 }
 
 // 3. Manifest.
+const jsonlInfo = await fileInfo(join(DATA, 'krillion-answers.jsonl.gz'));
+const csvInfo = await fileInfo(join(DATA, 'krillion-answers.csv.gz'));
 const manifest = {
   schema_version: 1,
   generated_at: generatedAt,
@@ -256,8 +281,8 @@ const manifest = {
     files: fileCount,
   },
   files: {
-    jsonl_gz: { bytes: jsonlGz.length, sha256: sha256(jsonlGz) },
-    csv_gz: { bytes: csvGz.length, sha256: sha256(csvGz) },
+    jsonl_gz: jsonlInfo,
+    csv_gz: csvInfo,
   },
 };
 writeFileSync(join(DATA, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
@@ -265,8 +290,8 @@ writeFileSync(join(DATA, 'manifest.json'), JSON.stringify(manifest, null, 2) + '
 console.log(
   `Done. ${prompts.length} prompts, ${rows.length} answers, ${groups.size} games, ${fileCount} tree files.`,
 );
-console.log(`  data/krillion-answers.jsonl.gz  ${(jsonlGz.length / 1048576).toFixed(1)} MB`);
-console.log(`  data/krillion-answers.csv.gz    ${(csvGz.length / 1048576).toFixed(1)} MB`);
+console.log(`  data/krillion-answers.jsonl.gz  ${(jsonlInfo.bytes / 1048576).toFixed(1)} MB`);
+console.log(`  data/krillion-answers.csv.gz    ${(csvInfo.bytes / 1048576).toFixed(1)} MB`);
 
 const { updateReadme } = await import('./build-readme-index.mjs');
 updateReadme();

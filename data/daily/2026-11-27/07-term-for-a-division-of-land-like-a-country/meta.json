@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a term for a division of land (like a country)",
+  "category": "Country / Geography / Places",
+  "round": 7,
+  "answers": 3775,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 3536,
+    "rare": 214,
+    "schooler": 18,
+    "plankton": 6
+  }
+}

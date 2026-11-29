@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a sport where you’re allowed to kick your opponent",
+  "category": "Sports & Games",
+  "round": 4,
+  "answers": 602,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 524,
+    "rare": 63,
+    "schooler": 10,
+    "plankton": 4
+  }
+}

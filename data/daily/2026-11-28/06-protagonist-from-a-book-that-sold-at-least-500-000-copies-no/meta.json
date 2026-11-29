@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a protagonist from a book that sold at least 500,000 copies (no manga)",
+  "category": "People & Entertainment",
+  "round": 6,
+  "answers": 14820,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 13462,
+    "rare": 1268,
+    "schooler": 86,
+    "plankton": 3
+  }
+}

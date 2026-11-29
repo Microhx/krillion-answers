@@ -2,8 +2,9 @@
 /**
  * Sanity-check the generated dataset against data/manifest.json.
  */
-import { readFileSync, existsSync } from 'node:fs';
-import { gunzipSync } from 'node:zlib';
+import { readFileSync, existsSync, createReadStream } from 'node:fs';
+import { createGunzip } from 'node:zlib';
+import { createInterface } from 'node:readline';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -36,11 +37,21 @@ for (const [key, expected] of Object.entries(manifest.files)) {
   );
 }
 
-const jsonl = gunzipSync(readFileSync(join(DATA, 'krillion-answers.jsonl.gz'))).toString('utf8');
-const lines = jsonl.split('\n').filter(Boolean);
-check('answer rows', lines.length, manifest.totals.answers);
+// Stream the JSONL so a large export does not need one giant string in memory.
+let lineCount = 0;
+let firstLine = null;
+const reader = createInterface({
+  input: createReadStream(join(DATA, 'krillion-answers.jsonl.gz')).pipe(createGunzip()),
+  crlfDelay: Infinity,
+});
+for await (const line of reader) {
+  if (!line) continue;
+  lineCount += 1;
+  if (firstLine === null) firstLine = line;
+}
+check('answer rows', lineCount, manifest.totals.answers);
 
-const sample = JSON.parse(lines[0]);
+const sample = JSON.parse(firstLine);
 check('row has prompt', typeof sample.prompt === 'string' && sample.prompt.length > 0, true);
 check('row has answer', typeof sample.answer === 'string' && sample.answer.length > 0, true);
 if (!manifest.includes_quips) check('no quip field', 'quip' in sample, false);

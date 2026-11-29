@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a song on a movie soundtrack from Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky",
+  "category": "People & Entertainment",
+  "round": 6,
+  "answers": 8236,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 7556,
+    "rare": 616,
+    "schooler": 52,
+    "plankton": 11
+  }
+}

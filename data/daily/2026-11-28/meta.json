@@ -1,0 +1,65 @@
+{
+  "mode": "daily",
+  "game_id": "2026-11-28",
+  "rounds": 7,
+  "answers": 100865,
+  "categories": {
+    "Food & Drink": 1,
+    "Country / Geography / Places": 1,
+    "People & Entertainment": 2,
+    "Sports & Games": 2,
+    "Words, Language & Numbers": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-green-fruit-or-vegetable.txt",
+      "folder": "01-green-fruit-or-vegetable",
+      "prompt": "Name a green fruit or vegetable",
+      "answers": 8341
+    },
+    {
+      "round": 2,
+      "file": "02-city-in-south-america-central-america-mexico-or-the-caribbea.txt",
+      "folder": "02-city-in-south-america-central-america-mexico-or-the-caribbea",
+      "prompt": "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",
+      "answers": 46675
+    },
+    {
+      "round": 3,
+      "file": "03-musician-who-has-passed-away-and-still-has-at-least-1-millio.txt",
+      "folder": "03-musician-who-has-passed-away-and-still-has-at-least-1-millio",
+      "prompt": "Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify",
+      "answers": 2082
+    },
+    {
+      "round": 4,
+      "file": "04-player-who-won-a-league-title-in-the-nba-premier-league-la-l.txt",
+      "folder": "04-player-who-won-a-league-title-in-the-nba-premier-league-la-l",
+      "prompt": "Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)",
+      "answers": 6164
+    },
+    {
+      "round": 5,
+      "file": "05-first-person-shooter-game.txt",
+      "folder": "05-first-person-shooter-game",
+      "prompt": "Name a first-person shooter game",
+      "answers": 11236
+    },
+    {
+      "round": 6,
+      "file": "06-protagonist-from-a-book-that-sold-at-least-500-000-copies-no.txt",
+      "folder": "06-protagonist-from-a-book-that-sold-at-least-500-000-copies-no",
+      "prompt": "Name a protagonist from a book that sold at least 500,000 copies (no manga)",
+      "answers": 14820
+    },
+    {
+      "round": 7,
+      "file": "07-term-from-astrology.txt",
+      "folder": "07-term-from-astrology",
+      "prompt": "Name a term from astrology",
+      "answers": 11547
+    }
+  ],
+  "generated_at": "2026-11-28T08:40:12.325Z"
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a first-person shooter game",
+  "category": "Sports & Games",
+  "round": 5,
+  "answers": 11236,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 10854,
+    "rare": 307,
+    "schooler": 70,
+    "plankton": 4
+  }
+}
