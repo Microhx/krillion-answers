@@ -1,0 +1,65 @@
+{
+  "mode": "daily",
+  "game_id": "2026-11-30",
+  "rounds": 7,
+  "answers": 12341,
+  "categories": {
+    "Country / Geography / Places": 1,
+    "Body, Health & Medicine": 2,
+    "Objects, Tools & Materials": 2,
+    "People & Entertainment": 1,
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-country-ending-in-ia.txt",
+      "folder": "01-country-ending-in-ia",
+      "prompt": "Name a country ending in -ia",
+      "answers": 40
+    },
+    {
+      "round": 2,
+      "file": "02-bone-or-joint-in-the-human-body.txt",
+      "folder": "02-bone-or-joint-in-the-human-body",
+      "prompt": "Name a bone or joint in the human body",
+      "answers": 751
+    },
+    {
+      "round": 3,
+      "file": "03-name-something-used-to-do-laundry.txt",
+      "folder": "03-name-something-used-to-do-laundry",
+      "prompt": "Name something used to do laundry",
+      "answers": 549
+    },
+    {
+      "round": 4,
+      "file": "04-pet-supply.txt",
+      "folder": "04-pet-supply",
+      "prompt": "Name a pet supply",
+      "answers": 2192
+    },
+    {
+      "round": 5,
+      "file": "05-surgery-or-procedure-people-get-for-cosmetic-reasons.txt",
+      "folder": "05-surgery-or-procedure-people-get-for-cosmetic-reasons",
+      "prompt": "Name a surgery or procedure people get for cosmetic reasons",
+      "answers": 1650
+    },
+    {
+      "round": 6,
+      "file": "06-part-of-a-musical-instrument.txt",
+      "folder": "06-part-of-a-musical-instrument",
+      "prompt": "Name a part of a musical instrument",
+      "answers": 5749
+    },
+    {
+      "round": 7,
+      "file": "07-name-something-a-weather-forecast-predicts.txt",
+      "folder": "07-name-something-a-weather-forecast-predicts",
+      "prompt": "Name something a weather forecast predicts",
+      "answers": 1410
+    }
+  ],
+  "generated_at": "2026-11-30T09:01:35.543Z"
+}

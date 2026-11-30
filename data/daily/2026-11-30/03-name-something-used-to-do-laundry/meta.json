@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something used to do laundry",
+  "category": "Objects, Tools & Materials",
+  "round": 3,
+  "answers": 549,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 410,
+    "rare": 113,
+    "schooler": 22,
+    "plankton": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something a weather forecast predicts",
+  "category": "Animals & Nature",
+  "round": 7,
+  "answers": 1410,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 1183,
+    "rare": 186,
+    "schooler": 31,
+    "plankton": 9
+  }
+}

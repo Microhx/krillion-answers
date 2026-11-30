@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a pet supply",
+  "category": "Objects, Tools & Materials",
+  "round": 4,
+  "answers": 2192,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 1793,
+    "rare": 343,
+    "schooler": 47,
+    "plankton": 8
+  }
+}

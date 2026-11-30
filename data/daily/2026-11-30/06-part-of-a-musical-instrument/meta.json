@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a part of a musical instrument",
+  "category": "People & Entertainment",
+  "round": 6,
+  "answers": 5749,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 5504,
+    "rare": 215,
+    "schooler": 27,
+    "plankton": 2
+  }
+}
