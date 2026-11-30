@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a series with at least three movies (1000+ imdb votes)",
+  "category": "People & Entertainment",
+  "round": 2,
+  "answers": 1340,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 886,
+    "rare": 365,
+    "schooler": 79,
+    "plankton": 9
+  }
+}

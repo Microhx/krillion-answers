@@ -1,0 +1,67 @@
+{
+  "mode": "daily",
+  "game_id": "2026-11-29",
+  "rounds": 7,
+  "answers": 36367,
+  "categories": {
+    "Animals & Nature": 1,
+    "People & Entertainment": 1,
+    "Body, Health & Medicine": 1,
+    "Brands / Companies / Apps": 1,
+    "Country / Geography / Places": 1,
+    "Objects, Tools & Materials": 1,
+    "Work, Money & Society": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-living-reptile.txt",
+      "folder": "01-living-reptile",
+      "prompt": "Name a living reptile",
+      "answers": 13573
+    },
+    {
+      "round": 2,
+      "file": "02-series-with-at-least-three-movies-1000-imdb-votes.txt",
+      "folder": "02-series-with-at-least-three-movies-1000-imdb-votes",
+      "prompt": "Name a series with at least three movies (1000+ imdb votes)",
+      "answers": 1340
+    },
+    {
+      "round": 3,
+      "file": "03-name-something-from-the-human-body-that-a-living-person-can.txt",
+      "folder": "03-name-something-from-the-human-body-that-a-living-person-can",
+      "prompt": "Name something from the human body that a living person can donate to another person",
+      "answers": 98
+    },
+    {
+      "round": 4,
+      "file": "04-clothing-retailer-with-stores-in-more-than-one-country.txt",
+      "folder": "04-clothing-retailer-with-stores-in-more-than-one-country",
+      "prompt": "Name a clothing retailer with stores in more than one country",
+      "answers": 2486
+    },
+    {
+      "round": 5,
+      "file": "05-body-of-water-that-touches-at-least-two-countries.txt",
+      "folder": "05-body-of-water-that-touches-at-least-two-countries",
+      "prompt": "Name a body of water that touches at least two countries",
+      "answers": 12318
+    },
+    {
+      "round": 6,
+      "file": "06-device-a-smartphone-can-do-the-job-of.txt",
+      "folder": "06-device-a-smartphone-can-do-the-job-of",
+      "prompt": "Name a device a smartphone can do the job of",
+      "answers": 861
+    },
+    {
+      "round": 7,
+      "file": "07-person-who-has-appeared-on-a-banknote-or-coin-issued-for-eve.txt",
+      "folder": "07-person-who-has-appeared-on-a-banknote-or-coin-issued-for-eve",
+      "prompt": "Name a person who has appeared on a banknote or coin issued for everyday use",
+      "answers": 5691
+    }
+  ],
+  "generated_at": "2026-11-29T12:57:30.702Z"
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a clothing retailer with stores in more than one country",
+  "category": "Brands / Companies / Apps",
+  "round": 4,
+  "answers": 2486,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 2101,
+    "rare": 317,
+    "schooler": 63,
+    "plankton": 4
+  }
+}

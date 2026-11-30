@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a living reptile",
+  "category": "Animals & Nature",
+  "round": 1,
+  "answers": 13573,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 13323,
+    "rare": 223,
+    "schooler": 18,
+    "plankton": 8
+  }
+}

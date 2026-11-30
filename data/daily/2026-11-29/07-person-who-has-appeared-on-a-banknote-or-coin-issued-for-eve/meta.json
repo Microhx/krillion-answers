@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a person who has appeared on a banknote or coin issued for everyday use",
+  "category": "Work, Money & Society",
+  "round": 7,
+  "answers": 5691,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 5384,
+    "rare": 289,
+    "schooler": 13,
+    "plankton": 4
+  }
+}

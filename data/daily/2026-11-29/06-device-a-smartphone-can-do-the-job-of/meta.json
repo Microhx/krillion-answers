@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a device a smartphone can do the job of",
+  "category": "Objects, Tools & Materials",
+  "round": 6,
+  "answers": 861,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 662,
+    "rare": 180,
+    "schooler": 13,
+    "plankton": 5
+  }
+}
