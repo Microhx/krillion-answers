@@ -13,7 +13,14 @@ from the browser game *Krillion*.
   repository claims no ownership over them.
 - **Scope.** The published dataset intentionally **excludes** the publisher's
   authored "quip" descriptions. Only short factual fields are distributed:
-  mode, date/game id, round, prompt, answer, tier, score, category.
+  mode, date/game id, round, prompt, answer, tier, score, source,
+  observed_count.
+- **Change of source.** Up to `2026-11-30` the daily answers come from the
+  publisher's public reveal data. From `2026-12-01` the reveal endpoint stopped
+  publishing daily answer sheets, so later rows are **player-submitted answers**
+  taken from the public answer-popularity aggregate. Their `tier` and `score`
+  are derived from submission share, not published values. Rows carry a
+  `source` field so the two can be told apart.
 - **Purpose.** Reference, research and personal tooling. Do not use it to
   build a competing product or to misrepresent the official game.
 - **Take-down.** If you are the rights holder and want content removed, open an

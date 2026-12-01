@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a city or town with more people than its country’s capital",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 285,
+  "tiers": {
+    "krillion": 207,
+    "deepcut": 34,
+    "rare": 31,
+    "schooler": 11,
+    "tooclever": 2
+  }
+}

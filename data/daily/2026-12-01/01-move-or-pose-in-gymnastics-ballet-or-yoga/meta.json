@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a move or pose in gymnastics, ballet, or yoga",
+  "category": "Other / Abstract",
+  "round": 1,
+  "answers": 2376,
+  "tiers": {
+    "krillion": 2197,
+    "deepcut": 136,
+    "rare": 36,
+    "schooler": 6,
+    "tooclever": 1
+  }
+}

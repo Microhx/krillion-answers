@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-01",
+  "rounds": 7,
+  "answers": 15973,
+  "categories": {
+    "Other / Abstract": 1,
+    "Words, Language & Numbers": 1,
+    "People & Entertainment": 1,
+    "Country / Geography / Places": 2,
+    "Food & Drink": 1,
+    "Work, Money & Society": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-move-or-pose-in-gymnastics-ballet-or-yoga.txt",
+      "folder": "01-move-or-pose-in-gymnastics-ballet-or-yoga",
+      "prompt": "Name a move or pose in gymnastics, ballet, or yoga",
+      "answers": 2376
+    },
+    {
+      "round": 2,
+      "file": "02-way-to-say-thank-you-in-any-language-phrases-over-2-words-do.txt",
+      "folder": "02-way-to-say-thank-you-in-any-language-phrases-over-2-words-do",
+      "prompt": "Name a way to say thank you in any language (phrases over 2 words don't count)",
+      "answers": 2213
+    },
+    {
+      "round": 3,
+      "file": "03-movie-where-the-main-character-is-a-teenager.txt",
+      "folder": "03-movie-where-the-main-character-is-a-teenager",
+      "prompt": "Name a movie where the main character is a teenager",
+      "answers": 6825
+    },
+    {
+      "round": 4,
+      "file": "04-city-or-town-with-more-people-than-its-country-s-capital.txt",
+      "folder": "04-city-or-town-with-more-people-than-its-country-s-capital",
+      "prompt": "Name a city or town with more people than its country’s capital",
+      "answers": 285
+    },
+    {
+      "round": 5,
+      "file": "05-way-to-preserve-food.txt",
+      "folder": "05-way-to-preserve-food",
+      "prompt": "Name a way to preserve food",
+      "answers": 362
+    },
+    {
+      "round": 6,
+      "file": "06-title-for-the-head-of-a-city-region-or-country-like-presiden.txt",
+      "folder": "06-title-for-the-head-of-a-city-region-or-country-like-presiden",
+      "prompt": "Name a title for the head of a city, region, or country (like president)",
+      "answers": 1321
+    },
+    {
+      "round": 7,
+      "file": "07-holiday-that-falls-on-a-different-date-depending-on-the-year.txt",
+      "folder": "07-holiday-that-falls-on-a-different-date-depending-on-the-year",
+      "prompt": "Name a holiday that falls on a different date depending on the year",
+      "answers": 2591
+    }
+  ],
+  "generated_at": "2026-12-01T08:53:52.343Z"
+}

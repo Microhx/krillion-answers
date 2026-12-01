@@ -16,6 +16,9 @@ CREATE TABLE IF NOT EXISTS answers (
   answer    TEXT NOT NULL,
   tier      TEXT NOT NULL,
   score     INTEGER NOT NULL,
+  quip      TEXT,
+  source    TEXT,
+  observed_count INTEGER,
   UNIQUE (prompt_id, answer)
 );
 

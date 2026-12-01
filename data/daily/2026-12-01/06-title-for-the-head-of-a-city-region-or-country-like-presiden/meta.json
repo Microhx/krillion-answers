@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a title for the head of a city, region, or country (like president)",
+  "category": "Country / Geography / Places",
+  "round": 6,
+  "answers": 1321,
+  "tiers": {
+    "krillion": 1210,
+    "deepcut": 70,
+    "rare": 28,
+    "schooler": 11,
+    "tooclever": 2
+  }
+}

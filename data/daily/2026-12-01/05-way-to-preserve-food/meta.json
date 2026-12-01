@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a way to preserve food",
+  "category": "Food & Drink",
+  "round": 5,
+  "answers": 362,
+  "tiers": {
+    "krillion": 298,
+    "deepcut": 33,
+    "rare": 16,
+    "schooler": 11,
+    "tooclever": 4
+  }
+}

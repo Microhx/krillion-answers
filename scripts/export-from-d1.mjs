@@ -97,7 +97,7 @@ const answers = [];
 for (let lo = 1; lo <= range.max; lo += PAGE) {
   const hi = lo + PAGE - 1;
   const rows = query(
-    `SELECT id, prompt_id, answer, tier, score${WITH_QUIPS ? ', quip' : ''}
+    `SELECT id, prompt_id, answer, tier, score, source, observed_count${WITH_QUIPS ? ', quip' : ''}
      FROM answers WHERE id BETWEEN ${lo} AND ${hi} ORDER BY id`,
   );
   answers.push(...rows);
@@ -119,6 +119,8 @@ for (const answer of answers) {
     answer: answer.answer,
     tier: answer.tier,
     score: answer.score,
+    source: answer.source ?? 'official',
+    observed_count: answer.observed_count ?? null,
   };
   if (WITH_QUIPS) row.quip = answer.quip ?? null;
   rows.push(row);
@@ -151,7 +153,18 @@ await writeGzip(join(DATA, 'krillion-answers.jsonl.gz'), function* jsonlChunks()
   for (const row of rows) yield `${JSON.stringify(row)}\n`;
 });
 
-const columns = ['mode', 'game_id', 'round', 'prompt', 'category', 'answer', 'tier', 'score'];
+const columns = [
+  'mode',
+  'game_id',
+  'round',
+  'prompt',
+  'category',
+  'answer',
+  'tier',
+  'score',
+  'source',
+  'observed_count',
+];
 if (WITH_QUIPS) columns.push('quip');
 await writeGzip(join(DATA, 'krillion-answers.csv.gz'), function* csvChunks() {
   yield `${columns.join(',')}\n`;

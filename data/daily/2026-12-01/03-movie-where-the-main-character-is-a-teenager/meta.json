@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a movie where the main character is a teenager",
+  "category": "People & Entertainment",
+  "round": 3,
+  "answers": 6825,
+  "tiers": {
+    "krillion": 6622,
+    "deepcut": 177,
+    "rare": 24,
+    "schooler": 2
+  }
+}

@@ -53,9 +53,24 @@ data/
 | `round` | number | 1–7 |
 | `prompt` | string | the question text |
 | `category` | string\|null | topic, e.g. `Animals & Nature` |
-| `answer` | string | an accepted answer |
+| `answer` | string | an accepted answer, or a player-submitted answer when `source` is `popularity` |
 | `tier` | string | `krillion`, `deepcut`, `rare`, `schooler`, `tooclever`, `plankton` |
 | `score` | number | 100, 85, 60, 30, 15 or 10 |
+| `source` | string | `official` (publisher reveal data) or `popularity` (player submissions) |
+| `observed_count` | number\|null | submissions seen for this answer; `null` for official rows |
+
+### Two sources
+
+- **`official`** — answers from the publisher's public reveal data, up to
+  `2026-11-30`. `tier` and `score` are the publisher's.
+- **`popularity`** — from `2026-12-01` onward, the public reveal stopped
+  exposing daily answer sheets. Rows in this range are the answers players
+  actually submitted, taken from the public answer-popularity aggregate.
+  `tier` and `score` are **derived** from each answer's share of that prompt's
+  submissions (rarer = higher), not published values.
+
+Both kinds share the same table and file layout, so always check `source`
+before treating a row as the publisher's accepted list.
 
 ### Tier scale
 
@@ -74,10 +89,11 @@ Every Daily Dive, newest first. Each link opens that date's folder on GitHub,
 where every prompt has both a `.txt` file and a folder of its own.
 
 <!-- daily-index:start -->
-138 dates · 2,749,043 answers. Newest first.
+139 dates · 2,765,016 answers. Newest first.
 
 | Date | Prompts | Answers |
 |---|---:|---:|
+| [2026-12-01](data/daily/2026-12-01/) | 7 | 15,973 |
 | [2026-11-30](data/daily/2026-11-30/) | 7 | 12,341 |
 | [2026-11-29](data/daily/2026-11-29/) | 7 | 36,367 |
 | [2026-11-28](data/daily/2026-11-28/) | 7 | 100,865 |
