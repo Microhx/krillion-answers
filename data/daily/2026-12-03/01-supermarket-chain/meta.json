@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a supermarket chain",
+  "category": "Brands / Companies / Apps",
+  "round": 1,
+  "answers": 5893,
+  "tiers": {
+    "krillion": 5696,
+    "deepcut": 165,
+    "rare": 30,
+    "schooler": 2
+  }
+}

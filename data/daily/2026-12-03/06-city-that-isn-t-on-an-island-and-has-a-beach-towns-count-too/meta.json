@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a city that isn't on an island and has a beach (towns count too)",
+  "category": "Country / Geography / Places",
+  "round": 6,
+  "answers": 6659,
+  "tiers": {
+    "krillion": 6454,
+    "deepcut": 181,
+    "rare": 24
+  }
+}

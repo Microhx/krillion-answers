@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a superhero with no superpowers (enhanced strength, stamina, reflexes, and senses are OK)",
+  "category": "People & Entertainment",
+  "round": 6,
+  "answers": 1701,
+  "tiers": {
+    "krillion": 1595,
+    "deepcut": 75,
+    "rare": 19,
+    "schooler": 10,
+    "tooclever": 2
+  }
+}

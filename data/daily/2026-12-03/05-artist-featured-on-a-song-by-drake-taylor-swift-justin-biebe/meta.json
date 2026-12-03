@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an artist featured on a song by Drake, Taylor Swift, Justin Bieber, or Bad Bunny",
+  "category": "People & Entertainment",
+  "round": 5,
+  "answers": 418,
+  "tiers": {
+    "krillion": 259,
+    "deepcut": 93,
+    "rare": 59,
+    "schooler": 7
+  }
+}

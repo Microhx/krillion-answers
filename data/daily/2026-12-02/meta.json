@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-02",
+  "rounds": 7,
+  "answers": 16789,
+  "categories": {
+    "Brands / Companies / Apps": 2,
+    "Country / Geography / Places": 1,
+    "Words, Language & Numbers": 1,
+    "Sports & Games": 1,
+    "People & Entertainment": 1,
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-shoe-brand.txt",
+      "folder": "01-shoe-brand",
+      "prompt": "Name a shoe brand",
+      "answers": 7593
+    },
+    {
+      "round": 2,
+      "file": "02-country-that-shares-a-land-border-with-exactly-one-or-two-ot.txt",
+      "folder": "02-country-that-shares-a-land-border-with-exactly-one-or-two-ot",
+      "prompt": "Name a country that shares a land border with exactly one or two other countries",
+      "answers": 50
+    },
+    {
+      "round": 3,
+      "file": "03-website-or-app-where-you-can-list-something-for-sale.txt",
+      "folder": "03-website-or-app-where-you-can-list-something-for-sale",
+      "prompt": "Name a website or app where you can list something for sale",
+      "answers": 3920
+    },
+    {
+      "round": 4,
+      "file": "04-military-term-for-a-group-of-soldiers-like-army.txt",
+      "folder": "04-military-term-for-a-group-of-soldiers-like-army",
+      "prompt": "Name a military term for a group of soldiers (like army)",
+      "answers": 785
+    },
+    {
+      "round": 5,
+      "file": "05-sports-team-whose-logo-contains-blue-nba-mlb-nhl-ipl-afl-pre.txt",
+      "folder": "05-sports-team-whose-logo-contains-blue-nba-mlb-nhl-ipl-afl-pre",
+      "prompt": "Name a sports team whose logo contains blue (NBA, MLB, NHL, IPL, AFL, Premier League, La Liga, Bundesliga, UEFA Champions League, or NFL/WFA Pro). Women’s equivalents count.",
+      "answers": 164
+    },
+    {
+      "round": 6,
+      "file": "06-superhero-with-no-superpowers-enhanced-strength-stamina-refl.txt",
+      "folder": "06-superhero-with-no-superpowers-enhanced-strength-stamina-refl",
+      "prompt": "Name a superhero with no superpowers (enhanced strength, stamina, reflexes, and senses are OK)",
+      "answers": 1701
+    },
+    {
+      "round": 7,
+      "file": "07-animal-without-legs-no-fish.txt",
+      "folder": "07-animal-without-legs-no-fish",
+      "prompt": "Name an animal without legs (no fish)",
+      "answers": 2576
+    }
+  ],
+  "generated_at": "2026-12-03T06:14:21.346Z"
+}

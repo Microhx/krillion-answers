@@ -4,7 +4,6 @@
  */
 import { readFileSync, existsSync, createReadStream } from 'node:fs';
 import { createGunzip } from 'node:zlib';
-import { createInterface } from 'node:readline';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -38,16 +37,24 @@ for (const [key, expected] of Object.entries(manifest.files)) {
 }
 
 // Stream the JSONL so a large export does not need one giant string in memory.
+// Count 0x0A bytes rather than readline lines: JSON strings may legally contain
+// U+2028/U+2029, which some readers treat as line breaks.
 let lineCount = 0;
 let firstLine = null;
-const reader = createInterface({
-  input: createReadStream(join(DATA, 'krillion-answers.jsonl.gz')).pipe(createGunzip()),
-  crlfDelay: Infinity,
-});
-for await (const line of reader) {
-  if (!line) continue;
-  lineCount += 1;
-  if (firstLine === null) firstLine = line;
+let head = Buffer.alloc(0);
+const stream = createReadStream(join(DATA, 'krillion-answers.jsonl.gz')).pipe(createGunzip());
+for await (const chunk of stream) {
+  for (let i = 0; i < chunk.length; i += 1) {
+    if (chunk[i] === 0x0a) lineCount += 1;
+  }
+  if (firstLine === null) {
+    head = Buffer.concat([head, chunk]);
+    const newline = head.indexOf(0x0a);
+    if (newline !== -1) {
+      firstLine = head.subarray(0, newline).toString('utf8');
+      head = Buffer.alloc(0);
+    }
+  }
 }
 check('answer rows', lineCount, manifest.totals.answers);
 

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a living animal native to a desert (polar deserts don't count)",
+  "category": "Animals & Nature",
+  "round": 3,
+  "answers": 2697,
+  "tiers": {
+    "krillion": 2523,
+    "deepcut": 129,
+    "rare": 38,
+    "schooler": 6,
+    "tooclever": 1
+  }
+}

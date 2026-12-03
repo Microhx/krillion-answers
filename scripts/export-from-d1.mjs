@@ -150,7 +150,11 @@ async function writeGzip(path, makeChunks) {
 }
 
 await writeGzip(join(DATA, 'krillion-answers.jsonl.gz'), function* jsonlChunks() {
-  for (const row of rows) yield `${JSON.stringify(row)}\n`;
+  for (const row of rows) {
+    // U+2028/U+2029 are valid in JSON but are line breaks to some readers.
+    const line = JSON.stringify(row).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+    yield `${line}\n`;
+  }
 });
 
 const columns = [

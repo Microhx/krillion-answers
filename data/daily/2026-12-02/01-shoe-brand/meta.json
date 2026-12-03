@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a shoe brand",
+  "category": "Brands / Companies / Apps",
+  "round": 1,
+  "answers": 7593,
+  "tiers": {
+    "krillion": 7428,
+    "deepcut": 130,
+    "rare": 32,
+    "schooler": 3
+  }
+}

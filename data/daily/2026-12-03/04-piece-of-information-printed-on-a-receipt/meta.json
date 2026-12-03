@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a piece of information printed on a receipt",
+  "category": "Other / Abstract",
+  "round": 4,
+  "answers": 1282,
+  "tiers": {
+    "krillion": 1170,
+    "deepcut": 73,
+    "rare": 25,
+    "schooler": 13,
+    "tooclever": 1
+  }
+}

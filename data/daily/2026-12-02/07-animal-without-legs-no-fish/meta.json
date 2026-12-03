@@ -1,0 +1,13 @@
+{
+  "prompt": "Name an animal without legs (no fish)",
+  "category": "Animals & Nature",
+  "round": 7,
+  "answers": 2576,
+  "tiers": {
+    "krillion": 2485,
+    "deepcut": 54,
+    "rare": 28,
+    "schooler": 6,
+    "tooclever": 3
+  }
+}

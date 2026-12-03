@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a country that shares a land border with exactly one or two other countries",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 50,
+  "tiers": {
+    "rare": 32,
+    "schooler": 16,
+    "tooclever": 2
+  }
+}

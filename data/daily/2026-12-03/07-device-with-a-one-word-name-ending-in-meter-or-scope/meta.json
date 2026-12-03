@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a device with a one-word name ending in -meter or -scope",
+  "category": "Objects, Tools & Materials",
+  "round": 7,
+  "answers": 2158,
+  "tiers": {
+    "krillion": 2041,
+    "deepcut": 80,
+    "rare": 26,
+    "schooler": 11
+  }
+}

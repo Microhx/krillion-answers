@@ -971,6 +971,20 @@ daily,2026-12-01,4,Country / Geography / Places,Name a city or town with more pe
 daily,2026-12-01,5,Food & Drink,Name a way to preserve food
 daily,2026-12-01,6,Country / Geography / Places,"Name a title for the head of a city, region, or country (like president)"
 daily,2026-12-01,7,"Work, Money & Society",Name a holiday that falls on a different date depending on the year
+daily,2026-12-02,1,Brands / Companies / Apps,Name a shoe brand
+daily,2026-12-02,2,Country / Geography / Places,Name a country that shares a land border with exactly one or two other countries
+daily,2026-12-02,3,Brands / Companies / Apps,Name a website or app where you can list something for sale
+daily,2026-12-02,4,"Words, Language & Numbers",Name a military term for a group of soldiers (like army)
+daily,2026-12-02,5,Sports & Games,"Name a sports team whose logo contains blue (NBA, MLB, NHL, IPL, AFL, Premier League, La Liga, Bundesliga, UEFA Champions League, or NFL/WFA Pro). Women’s equivalents count."
+daily,2026-12-02,6,People & Entertainment,"Name a superhero with no superpowers (enhanced strength, stamina, reflexes, and senses are OK)"
+daily,2026-12-02,7,Animals & Nature,Name an animal without legs (no fish)
+daily,2026-12-03,1,Brands / Companies / Apps,Name a supermarket chain
+daily,2026-12-03,2,People & Entertainment,"Name a TV show that first aired between 2000 and 2009 (1,000+ IMDb votes)"
+daily,2026-12-03,3,Animals & Nature,Name a living animal native to a desert (polar deserts don't count)
+daily,2026-12-03,4,Other / Abstract,Name a piece of information printed on a receipt
+daily,2026-12-03,5,People & Entertainment,"Name an artist featured on a song by Drake, Taylor Swift, Justin Bieber, or Bad Bunny"
+daily,2026-12-03,6,Country / Geography / Places,Name a city that isn't on an island and has a beach (towns count too)
+daily,2026-12-03,7,"Objects, Tools & Materials",Name a device with a one-word name ending in -meter or -scope
 geography,1,1,Country / Geography / Places,Name a country in Africa
 geography,1,2,Country / Geography / Places,Name a national capital that is not its country’s largest city
 geography,1,3,Country / Geography / Places,Name a desert

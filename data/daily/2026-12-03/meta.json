@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-03",
+  "rounds": 7,
+  "answers": 20693,
+  "categories": {
+    "Brands / Companies / Apps": 1,
+    "People & Entertainment": 2,
+    "Animals & Nature": 1,
+    "Other / Abstract": 1,
+    "Country / Geography / Places": 1,
+    "Objects, Tools & Materials": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-supermarket-chain.txt",
+      "folder": "01-supermarket-chain",
+      "prompt": "Name a supermarket chain",
+      "answers": 5893
+    },
+    {
+      "round": 2,
+      "file": "02-tv-show-that-first-aired-between-2000-and-2009-1-000-imdb-vo.txt",
+      "folder": "02-tv-show-that-first-aired-between-2000-and-2009-1-000-imdb-vo",
+      "prompt": "Name a TV show that first aired between 2000 and 2009 (1,000+ IMDb votes)",
+      "answers": 1586
+    },
+    {
+      "round": 3,
+      "file": "03-living-animal-native-to-a-desert-polar-deserts-don-t-count.txt",
+      "folder": "03-living-animal-native-to-a-desert-polar-deserts-don-t-count",
+      "prompt": "Name a living animal native to a desert (polar deserts don't count)",
+      "answers": 2697
+    },
+    {
+      "round": 4,
+      "file": "04-piece-of-information-printed-on-a-receipt.txt",
+      "folder": "04-piece-of-information-printed-on-a-receipt",
+      "prompt": "Name a piece of information printed on a receipt",
+      "answers": 1282
+    },
+    {
+      "round": 5,
+      "file": "05-artist-featured-on-a-song-by-drake-taylor-swift-justin-biebe.txt",
+      "folder": "05-artist-featured-on-a-song-by-drake-taylor-swift-justin-biebe",
+      "prompt": "Name an artist featured on a song by Drake, Taylor Swift, Justin Bieber, or Bad Bunny",
+      "answers": 418
+    },
+    {
+      "round": 6,
+      "file": "06-city-that-isn-t-on-an-island-and-has-a-beach-towns-count-too.txt",
+      "folder": "06-city-that-isn-t-on-an-island-and-has-a-beach-towns-count-too",
+      "prompt": "Name a city that isn't on an island and has a beach (towns count too)",
+      "answers": 6659
+    },
+    {
+      "round": 7,
+      "file": "07-device-with-a-one-word-name-ending-in-meter-or-scope.txt",
+      "folder": "07-device-with-a-one-word-name-ending-in-meter-or-scope",
+      "prompt": "Name a device with a one-word name ending in -meter or -scope",
+      "answers": 2158
+    }
+  ],
+  "generated_at": "2026-12-03T06:14:21.346Z"
+}

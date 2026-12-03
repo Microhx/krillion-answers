@@ -1,0 +1,1 @@
+Name a device with a one-word name ending in -meter or -scope
