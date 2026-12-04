@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a one-word sport that ends in -ball",
+  "category": "Sports & Games",
+  "round": 4,
+  "answers": 195,
+  "tiers": {
+    "krillion": 113,
+    "deepcut": 50,
+    "rare": 15,
+    "schooler": 14,
+    "tooclever": 3
+  }
+}

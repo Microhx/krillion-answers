@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a country with the letter L in its name",
+  "category": "Country / Geography / Places",
+  "round": 1,
+  "answers": 69,
+  "tiers": {
+    "krillion": 2,
+    "deepcut": 17,
+    "rare": 36,
+    "schooler": 12,
+    "tooclever": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+  "category": "Country / Geography / Places",
+  "round": 6,
+  "answers": 2306,
+  "tiers": {
+    "krillion": 2141,
+    "deepcut": 130,
+    "rare": 31,
+    "schooler": 3,
+    "tooclever": 1
+  }
+}

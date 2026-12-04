@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+  "category": "Animals & Nature",
+  "round": 7,
+  "answers": 1720,
+  "tiers": {
+    "krillion": 1610,
+    "deepcut": 73,
+    "rare": 26,
+    "schooler": 9,
+    "tooclever": 2
+  }
+}

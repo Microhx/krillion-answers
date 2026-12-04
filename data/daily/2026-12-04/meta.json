@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-04",
+  "rounds": 7,
+  "answers": 11800,
+  "categories": {
+    "Country / Geography / Places": 2,
+    "Work, Money & Society": 1,
+    "Food & Drink": 1,
+    "Sports & Games": 1,
+    "People & Entertainment": 1,
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-country-with-the-letter-l-in-its-name.txt",
+      "folder": "01-country-with-the-letter-l-in-its-name",
+      "prompt": "Name a country with the letter L in its name",
+      "answers": 69
+    },
+    {
+      "round": 2,
+      "file": "02-bank-where-you-can-open-a-personal-account.txt",
+      "folder": "02-bank-where-you-can-open-a-personal-account",
+      "prompt": "Name a bank where you can open a personal account",
+      "answers": 4437
+    },
+    {
+      "round": 3,
+      "file": "03-cookie-biscuit-or-cracker-brand.txt",
+      "folder": "03-cookie-biscuit-or-cracker-brand",
+      "prompt": "Name a cookie, biscuit, or cracker brand",
+      "answers": 2253
+    },
+    {
+      "round": 4,
+      "file": "04-one-word-sport-that-ends-in-ball.txt",
+      "folder": "04-one-word-sport-that-ends-in-ball",
+      "prompt": "Name a one-word sport that ends in -ball",
+      "answers": 195
+    },
+    {
+      "round": 5,
+      "file": "05-actor-from-friends-the-office-us-stranger-things-breaking-ba.txt",
+      "folder": "05-actor-from-friends-the-office-us-stranger-things-breaking-ba",
+      "prompt": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+      "answers": 820
+    },
+    {
+      "round": 6,
+      "file": "06-name-someone-who-campaigned-to-lead-a-country-that-exists-to.txt",
+      "folder": "06-name-someone-who-campaigned-to-lead-a-country-that-exists-to",
+      "prompt": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+      "answers": 2306
+    },
+    {
+      "round": 7,
+      "file": "07-dinosaur-or-another-kind-of-animal-that-lived-during-the-age.txt",
+      "folder": "07-dinosaur-or-another-kind-of-animal-that-lived-during-the-age",
+      "prompt": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+      "answers": 1720
+    }
+  ],
+  "generated_at": "2026-12-04T05:41:00.774Z"
+}

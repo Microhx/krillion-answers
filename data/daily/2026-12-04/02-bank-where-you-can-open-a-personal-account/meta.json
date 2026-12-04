@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a bank where you can open a personal account",
+  "category": "Work, Money & Society",
+  "round": 2,
+  "answers": 4437,
+  "tiers": {
+    "krillion": 4280,
+    "deepcut": 115,
+    "rare": 39,
+    "schooler": 3
+  }
+}

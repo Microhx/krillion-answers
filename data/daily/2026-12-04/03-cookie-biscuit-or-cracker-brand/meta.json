@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a cookie, biscuit, or cracker brand",
+  "category": "Food & Drink",
+  "round": 3,
+  "answers": 2253,
+  "tiers": {
+    "krillion": 2089,
+    "deepcut": 128,
+    "rare": 31,
+    "schooler": 5
+  }
+}

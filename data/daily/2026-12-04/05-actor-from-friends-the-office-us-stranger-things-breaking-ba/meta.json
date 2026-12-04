@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+  "category": "People & Entertainment",
+  "round": 5,
+  "answers": 820,
+  "tiers": {
+    "krillion": 697,
+    "deepcut": 72,
+    "rare": 41,
+    "schooler": 10
+  }
+}
