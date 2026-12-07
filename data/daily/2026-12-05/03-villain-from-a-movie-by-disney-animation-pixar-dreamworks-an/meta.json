@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+  "category": "People & Entertainment",
+  "round": 3,
+  "answers": 1454,
+  "tiers": {
+    "krillion": 1321,
+    "deepcut": 84,
+    "rare": 39,
+    "schooler": 10
+  }
+}

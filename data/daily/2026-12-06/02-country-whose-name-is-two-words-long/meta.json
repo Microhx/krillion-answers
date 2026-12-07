@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a country whose name is two words long",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 29,
+  "tiers": {
+    "deepcut": 1,
+    "rare": 5,
+    "schooler": 21,
+    "tooclever": 2
+  }
+}

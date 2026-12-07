@@ -1,0 +1,67 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-05",
+  "rounds": 7,
+  "answers": 30951,
+  "categories": {
+    "Food & Drink": 1,
+    "Words, Language & Numbers": 1,
+    "People & Entertainment": 1,
+    "Objects, Tools & Materials": 1,
+    "Other / Abstract": 1,
+    "Country / Geography / Places": 1,
+    "Brands / Companies / Apps": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-type-of-coffee-or-tea.txt",
+      "folder": "01-type-of-coffee-or-tea",
+      "prompt": "Name a type of coffee or tea",
+      "answers": 3028
+    },
+    {
+      "round": 2,
+      "file": "02-city-or-town-that-starts-with-the-letter-m.txt",
+      "folder": "02-city-or-town-that-starts-with-the-letter-m",
+      "prompt": "Name a city or town that starts with the letter M",
+      "answers": 11409
+    },
+    {
+      "round": 3,
+      "file": "03-villain-from-a-movie-by-disney-animation-pixar-dreamworks-an.txt",
+      "folder": "03-villain-from-a-movie-by-disney-animation-pixar-dreamworks-an",
+      "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+      "answers": 1454
+    },
+    {
+      "round": 4,
+      "file": "04-musical-instrument-you-have-to-blow-into-to-play.txt",
+      "folder": "04-musical-instrument-you-have-to-blow-into-to-play",
+      "prompt": "Name a musical instrument you have to blow into to play",
+      "answers": 875
+    },
+    {
+      "round": 5,
+      "file": "05-board-or-tabletop-game-that-doesn-t-use-dice-games-played-wi.txt",
+      "folder": "05-board-or-tabletop-game-that-doesn-t-use-dice-games-played-wi",
+      "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+      "answers": 7726
+    },
+    {
+      "round": 6,
+      "file": "06-official-currency-of-a-country-in-europe-or-asia.txt",
+      "folder": "06-official-currency-of-a-country-in-europe-or-asia",
+      "prompt": "Name an official currency of a country in Europe or Asia",
+      "answers": 66
+    },
+    {
+      "round": 7,
+      "file": "07-ice-cream-or-frozen-yogurt-brand.txt",
+      "folder": "07-ice-cream-or-frozen-yogurt-brand",
+      "prompt": "Name an ice cream or frozen yogurt brand",
+      "answers": 6393
+    }
+  ],
+  "generated_at": "2026-12-06T11:19:23.916Z"
+}

@@ -1,0 +1,64 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-06",
+  "rounds": 7,
+  "answers": 15822,
+  "categories": {
+    "Food & Drink": 1,
+    "Country / Geography / Places": 2,
+    "Other / Abstract": 3,
+    "Sports & Games": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-type-of-bread-or-flatbread.txt",
+      "folder": "01-type-of-bread-or-flatbread",
+      "prompt": "Name a type of bread or flatbread",
+      "answers": 3101
+    },
+    {
+      "round": 2,
+      "file": "02-country-whose-name-is-two-words-long.txt",
+      "folder": "02-country-whose-name-is-two-words-long",
+      "prompt": "Name a country whose name is two words long",
+      "answers": 29
+    },
+    {
+      "round": 3,
+      "file": "03-fictional-prince-or-princess.txt",
+      "folder": "03-fictional-prince-or-princess",
+      "prompt": "Name a fictional prince or princess",
+      "answers": 7347
+    },
+    {
+      "round": 4,
+      "file": "04-type-of-glue-or-tape.txt",
+      "folder": "04-type-of-glue-or-tape",
+      "prompt": "Name a type of glue or tape",
+      "answers": 1390
+    },
+    {
+      "round": 5,
+      "file": "05-type-of-whale-penguin-or-seal-all-cetaceans-and-pinnipeds-co.txt",
+      "folder": "05-type-of-whale-penguin-or-seal-all-cetaceans-and-pinnipeds-co",
+      "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+      "answers": 519
+    },
+    {
+      "round": 6,
+      "file": "06-empire-or-ruling-dynasty-from-history.txt",
+      "folder": "06-empire-or-ruling-dynasty-from-history",
+      "prompt": "Name an empire or ruling dynasty from history",
+      "answers": 2200
+    },
+    {
+      "round": 7,
+      "file": "07-video-game-published-by-nintendo.txt",
+      "folder": "07-video-game-published-by-nintendo",
+      "prompt": "Name a video game published by Nintendo",
+      "answers": 1236
+    }
+  ],
+  "generated_at": "2026-12-06T11:19:23.916Z"
+}

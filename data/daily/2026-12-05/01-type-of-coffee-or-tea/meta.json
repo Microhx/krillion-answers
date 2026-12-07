@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a type of coffee or tea",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 3028,
+  "tiers": {
+    "krillion": 2848,
+    "deepcut": 134,
+    "rare": 40,
+    "schooler": 6
+  }
+}

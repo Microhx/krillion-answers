@@ -1,0 +1,13 @@
+{
+  "prompt": "Name an empire or ruling dynasty from history",
+  "category": "Other / Abstract",
+  "round": 6,
+  "answers": 2200,
+  "tiers": {
+    "krillion": 2057,
+    "deepcut": 106,
+    "rare": 27,
+    "schooler": 7,
+    "tooclever": 3
+  }
+}

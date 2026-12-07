@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a type of bread or flatbread",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 3101,
+  "tiers": {
+    "krillion": 2953,
+    "deepcut": 113,
+    "rare": 29,
+    "schooler": 6
+  }
+}

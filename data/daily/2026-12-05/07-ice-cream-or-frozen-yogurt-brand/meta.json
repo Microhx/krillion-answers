@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an ice cream or frozen yogurt brand",
+  "category": "Brands / Companies / Apps",
+  "round": 7,
+  "answers": 6393,
+  "tiers": {
+    "krillion": 6198,
+    "deepcut": 166,
+    "rare": 26,
+    "schooler": 3
+  }
+}

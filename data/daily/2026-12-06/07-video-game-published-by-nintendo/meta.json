@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a video game published by Nintendo",
+  "category": "Sports & Games",
+  "round": 7,
+  "answers": 1236,
+  "tiers": {
+    "krillion": 1082,
+    "deepcut": 120,
+    "rare": 24,
+    "schooler": 8,
+    "tooclever": 2
+  }
+}

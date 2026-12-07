@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a musical instrument you have to blow into to play",
+  "category": "Objects, Tools & Materials",
+  "round": 4,
+  "answers": 875,
+  "tiers": {
+    "krillion": 803,
+    "deepcut": 41,
+    "rare": 15,
+    "schooler": 13,
+    "tooclever": 3
+  }
+}
