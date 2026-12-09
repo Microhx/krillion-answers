@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+  "category": "Country / Geography / Places",
+  "round": 7,
+  "answers": 46,
+  "tiers": {
+    "deepcut": 3,
+    "rare": 24,
+    "schooler": 18,
+    "tooclever": 1
+  }
+}

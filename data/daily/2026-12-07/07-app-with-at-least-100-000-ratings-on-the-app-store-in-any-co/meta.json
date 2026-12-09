@@ -1,0 +1,11 @@
+{
+  "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+  "category": "Brands / Companies / Apps",
+  "round": 7,
+  "answers": 3543,
+  "tiers": {
+    "krillion": 3336,
+    "deepcut": 172,
+    "rare": 35
+  }
+}

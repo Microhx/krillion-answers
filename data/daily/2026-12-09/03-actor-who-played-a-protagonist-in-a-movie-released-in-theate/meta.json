@@ -1,0 +1,13 @@
+{
+  "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+  "category": "People & Entertainment",
+  "round": 3,
+  "answers": 436,
+  "tiers": {
+    "krillion": 330,
+    "deepcut": 73,
+    "rare": 23,
+    "schooler": 7,
+    "tooclever": 3
+  }
+}

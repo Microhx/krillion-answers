@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a city in China or Russia (towns count too)",
+  "category": "Country / Geography / Places",
+  "round": 3,
+  "answers": 9426,
+  "tiers": {
+    "krillion": 9299,
+    "deepcut": 105,
+    "rare": 12,
+    "schooler": 9,
+    "tooclever": 1
+  }
+}

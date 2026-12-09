@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a watch brand",
+  "category": "Brands / Companies / Apps",
+  "round": 1,
+  "answers": 1069,
+  "tiers": {
+    "krillion": 925,
+    "deepcut": 106,
+    "rare": 28,
+    "schooler": 9,
+    "tooclever": 1
+  }
+}

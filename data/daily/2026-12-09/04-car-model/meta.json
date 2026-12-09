@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a car model",
+  "category": "Other / Abstract",
+  "round": 4,
+  "answers": 1596,
+  "tiers": {
+    "krillion": 1376,
+    "deepcut": 192,
+    "rare": 28
+  }
+}

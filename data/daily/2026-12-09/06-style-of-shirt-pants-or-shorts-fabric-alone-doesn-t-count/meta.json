@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+  "category": "Other / Abstract",
+  "round": 6,
+  "answers": 408,
+  "tiers": {
+    "krillion": 273,
+    "deepcut": 87,
+    "rare": 39,
+    "schooler": 8,
+    "tooclever": 1
+  }
+}

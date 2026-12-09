@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a TV show that has a movie based on it",
+  "category": "People & Entertainment",
+  "round": 2,
+  "answers": 1432,
+  "tiers": {
+    "krillion": 1263,
+    "deepcut": 116,
+    "rare": 50,
+    "schooler": 3
+  }
+}

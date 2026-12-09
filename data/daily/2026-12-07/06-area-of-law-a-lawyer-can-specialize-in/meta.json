@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an area of law a lawyer can specialize in",
+  "category": "Work, Money & Society",
+  "round": 6,
+  "answers": 1613,
+  "tiers": {
+    "krillion": 1454,
+    "deepcut": 116,
+    "rare": 37,
+    "schooler": 6
+  }
+}

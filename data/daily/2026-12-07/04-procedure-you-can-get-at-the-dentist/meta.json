@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a procedure you can get at the dentist",
+  "category": "Other / Abstract",
+  "round": 4,
+  "answers": 742,
+  "tiers": {
+    "krillion": 658,
+    "deepcut": 46,
+    "rare": 27,
+    "schooler": 9,
+    "tooclever": 2
+  }
+}

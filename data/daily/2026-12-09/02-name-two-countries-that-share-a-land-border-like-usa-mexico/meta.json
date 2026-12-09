@@ -1,0 +1,12 @@
+{
+  "prompt": "Name two countries that share a land border (like USA, Mexico)",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 319,
+  "tiers": {
+    "krillion": 116,
+    "deepcut": 145,
+    "rare": 52,
+    "schooler": 6
+  }
+}

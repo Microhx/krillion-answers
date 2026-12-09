@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a pro sports team that has won its league championship since 2000",
+  "category": "Sports & Games",
+  "round": 2,
+  "answers": 1489,
+  "tiers": {
+    "krillion": 1304,
+    "deepcut": 130,
+    "rare": 53,
+    "schooler": 2
+  }
+}

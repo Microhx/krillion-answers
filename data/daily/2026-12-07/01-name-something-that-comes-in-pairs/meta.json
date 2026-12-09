@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something that comes in pairs",
+  "category": "Objects, Tools & Materials",
+  "round": 1,
+  "answers": 2331,
+  "tiers": {
+    "krillion": 2187,
+    "deepcut": 113,
+    "rare": 22,
+    "schooler": 7,
+    "tooclever": 2
+  }
+}

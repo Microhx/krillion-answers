@@ -1,0 +1,64 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-09",
+  "rounds": 7,
+  "answers": 6010,
+  "categories": {
+    "Brands / Companies / Apps": 1,
+    "Country / Geography / Places": 1,
+    "People & Entertainment": 3,
+    "Other / Abstract": 2
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-watch-brand.txt",
+      "folder": "01-watch-brand",
+      "prompt": "Name a watch brand",
+      "answers": 1069
+    },
+    {
+      "round": 2,
+      "file": "02-name-two-countries-that-share-a-land-border-like-usa-mexico.txt",
+      "folder": "02-name-two-countries-that-share-a-land-border-like-usa-mexico",
+      "prompt": "Name two countries that share a land border (like USA, Mexico)",
+      "answers": 319
+    },
+    {
+      "round": 3,
+      "file": "03-actor-who-played-a-protagonist-in-a-movie-released-in-theate.txt",
+      "folder": "03-actor-who-played-a-protagonist-in-a-movie-released-in-theate",
+      "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+      "answers": 436
+    },
+    {
+      "round": 4,
+      "file": "04-car-model.txt",
+      "folder": "04-car-model",
+      "prompt": "Name a car model",
+      "answers": 1596
+    },
+    {
+      "round": 5,
+      "file": "05-current-or-former-member-of-a-band-or-music-group-with-1m-mo.txt",
+      "folder": "05-current-or-former-member-of-a-band-or-music-group-with-1m-mo",
+      "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+      "answers": 1352
+    },
+    {
+      "round": 6,
+      "file": "06-style-of-shirt-pants-or-shorts-fabric-alone-doesn-t-count.txt",
+      "folder": "06-style-of-shirt-pants-or-shorts-fabric-alone-doesn-t-count",
+      "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+      "answers": 408
+    },
+    {
+      "round": 7,
+      "file": "07-player-who-s-played-in-a-men-s-or-women-s-fifa-world-cup.txt",
+      "folder": "07-player-who-s-played-in-a-men-s-or-women-s-fifa-world-cup",
+      "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+      "answers": 830
+    }
+  ],
+  "generated_at": "2026-12-09T05:17:14.988Z"
+}

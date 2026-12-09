@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-07",
+  "rounds": 7,
+  "answers": 21350,
+  "categories": {
+    "Objects, Tools & Materials": 1,
+    "People & Entertainment": 1,
+    "Country / Geography / Places": 1,
+    "Other / Abstract": 1,
+    "Brands / Companies / Apps": 2,
+    "Work, Money & Society": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-name-something-that-comes-in-pairs.txt",
+      "folder": "01-name-something-that-comes-in-pairs",
+      "prompt": "Name something that comes in pairs",
+      "answers": 2331
+    },
+    {
+      "round": 2,
+      "file": "02-tv-show-that-has-a-movie-based-on-it.txt",
+      "folder": "02-tv-show-that-has-a-movie-based-on-it",
+      "prompt": "Name a TV show that has a movie based on it",
+      "answers": 1432
+    },
+    {
+      "round": 3,
+      "file": "03-city-in-china-or-russia-towns-count-too.txt",
+      "folder": "03-city-in-china-or-russia-towns-count-too",
+      "prompt": "Name a city in China or Russia (towns count too)",
+      "answers": 9426
+    },
+    {
+      "round": 4,
+      "file": "04-procedure-you-can-get-at-the-dentist.txt",
+      "folder": "04-procedure-you-can-get-at-the-dentist",
+      "prompt": "Name a procedure you can get at the dentist",
+      "answers": 742
+    },
+    {
+      "round": 5,
+      "file": "05-brand-of-headphones-or-earbuds.txt",
+      "folder": "05-brand-of-headphones-or-earbuds",
+      "prompt": "Name a brand of headphones or earbuds",
+      "answers": 2263
+    },
+    {
+      "round": 6,
+      "file": "06-area-of-law-a-lawyer-can-specialize-in.txt",
+      "folder": "06-area-of-law-a-lawyer-can-specialize-in",
+      "prompt": "Name an area of law a lawyer can specialize in",
+      "answers": 1613
+    },
+    {
+      "round": 7,
+      "file": "07-app-with-at-least-100-000-ratings-on-the-app-store-in-any-co.txt",
+      "folder": "07-app-with-at-least-100-000-ratings-on-the-app-store-in-any-co",
+      "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+      "answers": 3543
+    }
+  ],
+  "generated_at": "2026-12-09T05:17:14.988Z"
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a brand of headphones or earbuds",
+  "category": "Brands / Companies / Apps",
+  "round": 5,
+  "answers": 2263,
+  "tiers": {
+    "krillion": 2156,
+    "deepcut": 74,
+    "rare": 23,
+    "schooler": 8,
+    "tooclever": 2
+  }
+}

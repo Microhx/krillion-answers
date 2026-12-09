@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a type of pepper",
+  "category": "Other / Abstract",
+  "round": 1,
+  "answers": 1027,
+  "tiers": {
+    "krillion": 938,
+    "deepcut": 59,
+    "rare": 16,
+    "schooler": 11,
+    "tooclever": 3
+  }
+}
