@@ -1,0 +1,13 @@
+{
+  "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+  "category": "Animals & Nature",
+  "round": 4,
+  "answers": 2205,
+  "tiers": {
+    "krillion": 2107,
+    "deepcut": 67,
+    "rare": 20,
+    "schooler": 7,
+    "tooclever": 4
+  }
+}

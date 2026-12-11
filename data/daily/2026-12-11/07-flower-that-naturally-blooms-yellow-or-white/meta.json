@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a flower that naturally blooms yellow or white",
+  "category": "Animals & Nature",
+  "round": 7,
+  "answers": 3274,
+  "tiers": {
+    "krillion": 3161,
+    "deepcut": 76,
+    "rare": 24,
+    "schooler": 12,
+    "tooclever": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a country with a J, Q, X, or Z in its name",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 26,
+  "tiers": {
+    "deepcut": 3,
+    "rare": 8,
+    "schooler": 10,
+    "tooclever": 3,
+    "plankton": 2
+  }
+}

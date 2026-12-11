@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a type of paint (colors don’t count)",
+  "category": "Other / Abstract",
+  "round": 5,
+  "answers": 556,
+  "tiers": {
+    "krillion": 430,
+    "deepcut": 84,
+    "rare": 37,
+    "schooler": 3,
+    "tooclever": 2
+  }
+}

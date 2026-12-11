@@ -1,0 +1,64 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-11",
+  "rounds": 7,
+  "answers": 13807,
+  "categories": {
+    "Other / Abstract": 3,
+    "Country / Geography / Places": 1,
+    "Objects, Tools & Materials": 1,
+    "Animals & Nature": 2
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-person-who-lived-before-the-year-1-ad.txt",
+      "folder": "01-person-who-lived-before-the-year-1-ad",
+      "prompt": "Name a person who lived before the year 1 AD",
+      "answers": 3740
+    },
+    {
+      "round": 2,
+      "file": "02-country-with-a-j-q-x-or-z-in-its-name.txt",
+      "folder": "02-country-with-a-j-q-x-or-z-in-its-name",
+      "prompt": "Name a country with a J, Q, X, or Z in its name",
+      "answers": 26
+    },
+    {
+      "round": 3,
+      "file": "03-name-something-with-a-built-in-drain.txt",
+      "folder": "03-name-something-with-a-built-in-drain",
+      "prompt": "Name something with a built-in drain",
+      "answers": 1364
+    },
+    {
+      "round": 4,
+      "file": "04-animal-with-at-least-8-arms-legs-or-tentacles-in-total.txt",
+      "folder": "04-animal-with-at-least-8-arms-legs-or-tentacles-in-total",
+      "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+      "answers": 2205
+    },
+    {
+      "round": 5,
+      "file": "05-type-of-paint-colors-don-t-count.txt",
+      "folder": "05-type-of-paint-colors-don-t-count",
+      "prompt": "Name a type of paint (colors don’t count)",
+      "answers": 556
+    },
+    {
+      "round": 6,
+      "file": "06-man-made-structure-over-150-metres-about-492-feet-tall.txt",
+      "folder": "06-man-made-structure-over-150-metres-about-492-feet-tall",
+      "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+      "answers": 2642
+    },
+    {
+      "round": 7,
+      "file": "07-flower-that-naturally-blooms-yellow-or-white.txt",
+      "folder": "07-flower-that-naturally-blooms-yellow-or-white",
+      "prompt": "Name a flower that naturally blooms yellow or white",
+      "answers": 3274
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

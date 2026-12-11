@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a person who lived before the year 1 AD",
+  "category": "Other / Abstract",
+  "round": 1,
+  "answers": 3740,
+  "tiers": {
+    "krillion": 3626,
+    "deepcut": 74,
+    "rare": 32,
+    "schooler": 7,
+    "tooclever": 1
+  }
+}
