@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a city that ends in O",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 5467,
+  "tiers": {
+    "krillion": 5316,
+    "deepcut": 119,
+    "rare": 27,
+    "schooler": 5
+  }
+}

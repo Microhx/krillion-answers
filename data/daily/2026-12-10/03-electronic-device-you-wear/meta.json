@@ -1,0 +1,14 @@
+{
+  "prompt": "Name an electronic device you wear",
+  "category": "Objects, Tools & Materials",
+  "round": 3,
+  "answers": 601,
+  "tiers": {
+    "krillion": 529,
+    "deepcut": 46,
+    "rare": 14,
+    "schooler": 9,
+    "tooclever": 2,
+    "plankton": 1
+  }
+}

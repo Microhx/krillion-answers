@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a game you can play without any equipment",
+  "category": "Objects, Tools & Materials",
+  "round": 7,
+  "answers": 1014,
+  "tiers": {
+    "krillion": 899,
+    "deepcut": 73,
+    "rare": 30,
+    "schooler": 10,
+    "tooclever": 2
+  }
+}

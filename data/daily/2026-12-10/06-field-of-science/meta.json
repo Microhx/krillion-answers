@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a field of science",
+  "category": "Other / Abstract",
+  "round": 6,
+  "answers": 3785,
+  "tiers": {
+    "krillion": 3604,
+    "deepcut": 138,
+    "rare": 40,
+    "schooler": 3
+  }
+}

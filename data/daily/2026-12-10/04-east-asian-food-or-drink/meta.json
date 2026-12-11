@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an East Asian food or drink",
+  "category": "Food & Drink",
+  "round": 4,
+  "answers": 2995,
+  "tiers": {
+    "krillion": 2819,
+    "deepcut": 137,
+    "rare": 31,
+    "schooler": 8
+  }
+}

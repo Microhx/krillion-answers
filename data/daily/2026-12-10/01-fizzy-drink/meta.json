@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a fizzy drink",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 3386,
+  "tiers": {
+    "krillion": 3198,
+    "deepcut": 141,
+    "rare": 45,
+    "schooler": 2
+  }
+}

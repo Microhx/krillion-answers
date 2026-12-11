@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something you rub or wipe your body with to get clean",
+  "category": "Objects, Tools & Materials",
+  "round": 5,
+  "answers": 430,
+  "tiers": {
+    "krillion": 322,
+    "deepcut": 62,
+    "rare": 34,
+    "schooler": 11,
+    "tooclever": 1
+  }
+}

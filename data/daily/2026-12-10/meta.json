@@ -1,0 +1,64 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-10",
+  "rounds": 7,
+  "answers": 17678,
+  "categories": {
+    "Food & Drink": 2,
+    "Country / Geography / Places": 1,
+    "Objects, Tools & Materials": 3,
+    "Other / Abstract": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-fizzy-drink.txt",
+      "folder": "01-fizzy-drink",
+      "prompt": "Name a fizzy drink",
+      "answers": 3386
+    },
+    {
+      "round": 2,
+      "file": "02-city-that-ends-in-o.txt",
+      "folder": "02-city-that-ends-in-o",
+      "prompt": "Name a city that ends in O",
+      "answers": 5467
+    },
+    {
+      "round": 3,
+      "file": "03-electronic-device-you-wear.txt",
+      "folder": "03-electronic-device-you-wear",
+      "prompt": "Name an electronic device you wear",
+      "answers": 601
+    },
+    {
+      "round": 4,
+      "file": "04-east-asian-food-or-drink.txt",
+      "folder": "04-east-asian-food-or-drink",
+      "prompt": "Name an East Asian food or drink",
+      "answers": 2995
+    },
+    {
+      "round": 5,
+      "file": "05-name-something-you-rub-or-wipe-your-body-with-to-get-clean.txt",
+      "folder": "05-name-something-you-rub-or-wipe-your-body-with-to-get-clean",
+      "prompt": "Name something you rub or wipe your body with to get clean",
+      "answers": 430
+    },
+    {
+      "round": 6,
+      "file": "06-field-of-science.txt",
+      "folder": "06-field-of-science",
+      "prompt": "Name a field of science",
+      "answers": 3785
+    },
+    {
+      "round": 7,
+      "file": "07-game-you-can-play-without-any-equipment.txt",
+      "folder": "07-game-you-can-play-without-any-equipment",
+      "prompt": "Name a game you can play without any equipment",
+      "answers": 1014
+    }
+  ],
+  "generated_at": "2026-12-10T05:54:00.853Z"
+}
