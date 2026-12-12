@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a kind of suit you can wear",
+  "category": "Other / Abstract",
+  "round": 5,
+  "answers": 891,
+  "tiers": {
+    "krillion": 760,
+    "deepcut": 96,
+    "rare": 27,
+    "schooler": 6,
+    "tooclever": 2
+  }
+}

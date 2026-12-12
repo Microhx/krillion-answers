@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+  "category": "Food & Drink",
+  "round": 6,
+  "answers": 3521,
+  "tiers": {
+    "krillion": 3439,
+    "deepcut": 44,
+    "rare": 25,
+    "schooler": 10,
+    "tooclever": 3
+  }
+}

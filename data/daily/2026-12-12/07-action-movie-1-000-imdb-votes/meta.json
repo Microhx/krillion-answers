@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an action movie (1,000+ IMDb votes)",
+  "category": "People & Entertainment",
+  "round": 7,
+  "answers": 7644,
+  "tiers": {
+    "krillion": 7442,
+    "deepcut": 184,
+    "rare": 17,
+    "schooler": 1
+  }
+}

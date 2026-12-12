@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something a waiter brings to your table other than food or drinks",
+  "category": "Food & Drink",
+  "round": 2,
+  "answers": 1132,
+  "tiers": {
+    "krillion": 1014,
+    "deepcut": 81,
+    "rare": 28,
+    "schooler": 7,
+    "tooclever": 2
+  }
+}

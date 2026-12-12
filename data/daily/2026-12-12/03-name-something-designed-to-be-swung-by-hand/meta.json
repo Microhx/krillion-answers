@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something designed to be swung by hand",
+  "category": "Objects, Tools & Materials",
+  "round": 3,
+  "answers": 1268,
+  "tiers": {
+    "krillion": 1163,
+    "deepcut": 61,
+    "rare": 32,
+    "schooler": 11,
+    "tooclever": 1
+  }
+}

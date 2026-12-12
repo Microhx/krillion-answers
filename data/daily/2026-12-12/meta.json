@@ -1,0 +1,65 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-12",
+  "rounds": 7,
+  "answers": 20068,
+  "categories": {
+    "People & Entertainment": 2,
+    "Food & Drink": 2,
+    "Objects, Tools & Materials": 1,
+    "Country / Geography / Places": 1,
+    "Other / Abstract": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-app-that-shows-your-location-on-a-map.txt",
+      "folder": "01-app-that-shows-your-location-on-a-map",
+      "prompt": "Name an app that shows your location on a map",
+      "answers": 5578
+    },
+    {
+      "round": 2,
+      "file": "02-name-something-a-waiter-brings-to-your-table-other-than-food.txt",
+      "folder": "02-name-something-a-waiter-brings-to-your-table-other-than-food",
+      "prompt": "Name something a waiter brings to your table other than food or drinks",
+      "answers": 1132
+    },
+    {
+      "round": 3,
+      "file": "03-name-something-designed-to-be-swung-by-hand.txt",
+      "folder": "03-name-something-designed-to-be-swung-by-hand",
+      "prompt": "Name something designed to be swung by hand",
+      "answers": 1268
+    },
+    {
+      "round": 4,
+      "file": "04-country-entirely-south-of-the-equator.txt",
+      "folder": "04-country-entirely-south-of-the-equator",
+      "prompt": "Name a country entirely south of the equator",
+      "answers": 34
+    },
+    {
+      "round": 5,
+      "file": "05-kind-of-suit-you-can-wear.txt",
+      "folder": "05-kind-of-suit-you-can-wear",
+      "prompt": "Name a kind of suit you can wear",
+      "answers": 891
+    },
+    {
+      "round": 6,
+      "file": "06-fruit-with-a-part-inside-that-people-usually-don-t-eat-or-ea.txt",
+      "folder": "06-fruit-with-a-part-inside-that-people-usually-don-t-eat-or-ea",
+      "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+      "answers": 3521
+    },
+    {
+      "round": 7,
+      "file": "07-action-movie-1-000-imdb-votes.txt",
+      "folder": "07-action-movie-1-000-imdb-votes",
+      "prompt": "Name an action movie (1,000+ IMDb votes)",
+      "answers": 7644
+    }
+  ],
+  "generated_at": "2026-12-12T08:32:19.819Z"
+}

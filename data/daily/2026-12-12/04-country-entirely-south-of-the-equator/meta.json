@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a country entirely south of the equator",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 34,
+  "tiers": {
+    "rare": 16,
+    "schooler": 14,
+    "tooclever": 4
+  }
+}
