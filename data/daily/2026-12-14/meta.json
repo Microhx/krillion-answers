@@ -1,0 +1,67 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-14",
+  "rounds": 7,
+  "answers": 5608,
+  "categories": {
+    "Other / Abstract": 1,
+    "People & Entertainment": 1,
+    "Food & Drink": 1,
+    "Country / Geography / Places": 1,
+    "Work, Money & Society": 1,
+    "Words, Language & Numbers": 1,
+    "Objects, Tools & Materials": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-vehicle-you-steer-without-a-steering-wheel.txt",
+      "folder": "01-vehicle-you-steer-without-a-steering-wheel",
+      "prompt": "Name a vehicle you steer without a steering wheel",
+      "answers": 504
+    },
+    {
+      "round": 2,
+      "file": "02-song-by-rihanna-bruno-mars-adele-beyonc-ed-sheeran-or-the-we.txt",
+      "folder": "02-song-by-rihanna-bruno-mars-adele-beyonc-ed-sheeran-or-the-we",
+      "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
+      "answers": 942
+    },
+    {
+      "round": 3,
+      "file": "03-type-of-cheese-or-a-type-of-yogurt-flavors-don-t-count.txt",
+      "folder": "03-type-of-cheese-or-a-type-of-yogurt-flavors-don-t-count",
+      "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+      "answers": 623
+    },
+    {
+      "round": 4,
+      "file": "04-city-or-town-in-france-spain-germany-switzerland-or-austria.txt",
+      "folder": "04-city-or-town-in-france-spain-germany-switzerland-or-austria",
+      "prompt": "Name a city or town in France, Spain, Germany, Switzerland, or Austria",
+      "answers": 2146
+    },
+    {
+      "round": 5,
+      "file": "05-job-where-you-wear-gloves.txt",
+      "folder": "05-job-where-you-wear-gloves",
+      "prompt": "Name a job where you wear gloves",
+      "answers": 631
+    },
+    {
+      "round": 6,
+      "file": "06-one-word-animal-with-a-double-letter-like-rabbit.txt",
+      "folder": "06-one-word-animal-with-a-double-letter-like-rabbit",
+      "prompt": "Name a one-word animal with a double letter (like rabbit)",
+      "answers": 399
+    },
+    {
+      "round": 7,
+      "file": "07-man-made-object-with-legs.txt",
+      "folder": "07-man-made-object-with-legs",
+      "prompt": "Name a man-made object with legs",
+      "answers": 363
+    }
+  ],
+  "generated_at": "2026-12-14T05:16:41.470Z"
+}

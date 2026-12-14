@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
+  "category": "People & Entertainment",
+  "round": 2,
+  "answers": 942,
+  "tiers": {
+    "krillion": 707,
+    "deepcut": 200,
+    "rare": 34,
+    "tooclever": 1
+  }
+}

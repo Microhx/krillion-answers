@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a city or town in France, Spain, Germany, Switzerland, or Austria",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 2146,
+  "tiers": {
+    "krillion": 2004,
+    "deepcut": 114,
+    "rare": 22,
+    "schooler": 5,
+    "tooclever": 1
+  }
+}

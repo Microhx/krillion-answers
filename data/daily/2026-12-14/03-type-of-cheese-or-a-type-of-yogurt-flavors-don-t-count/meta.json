@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+  "category": "Food & Drink",
+  "round": 3,
+  "answers": 623,
+  "tiers": {
+    "krillion": 501,
+    "deepcut": 77,
+    "rare": 34,
+    "schooler": 10,
+    "tooclever": 1
+  }
+}

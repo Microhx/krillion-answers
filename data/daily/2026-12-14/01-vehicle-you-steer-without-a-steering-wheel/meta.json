@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a vehicle you steer without a steering wheel",
+  "category": "Other / Abstract",
+  "round": 1,
+  "answers": 504,
+  "tiers": {
+    "krillion": 386,
+    "deepcut": 66,
+    "rare": 39,
+    "schooler": 12,
+    "tooclever": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a man-made object with legs",
+  "category": "Objects, Tools & Materials",
+  "round": 7,
+  "answers": 363,
+  "tiers": {
+    "krillion": 253,
+    "deepcut": 73,
+    "rare": 30,
+    "schooler": 3,
+    "tooclever": 4
+  }
+}

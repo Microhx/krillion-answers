@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a one-word animal with a double letter (like rabbit)",
+  "category": "Words, Language & Numbers",
+  "round": 6,
+  "answers": 399,
+  "tiers": {
+    "krillion": 284,
+    "deepcut": 63,
+    "rare": 44,
+    "schooler": 7,
+    "tooclever": 1
+  }
+}
