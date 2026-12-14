@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a brown or black sauce, dip, or condiment",
+  "category": "Food & Drink",
+  "round": 3,
+  "answers": 676,
+  "tiers": {
+    "krillion": 577,
+    "deepcut": 63,
+    "rare": 26,
+    "schooler": 7,
+    "tooclever": 3
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-13",
+  "rounds": 7,
+  "answers": 5563,
+  "categories": {
+    "Body, Health & Medicine": 1,
+    "Animals & Nature": 1,
+    "Food & Drink": 1,
+    "Country / Geography / Places": 1,
+    "Objects, Tools & Materials": 2,
+    "Sports & Games": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-body-part-in-the-human-digestive-system.txt",
+      "folder": "01-body-part-in-the-human-digestive-system",
+      "prompt": "Name a body part in the human digestive system",
+      "answers": 812
+    },
+    {
+      "round": 2,
+      "file": "02-type-of-animal-that-talks-in-the-lion-king-finding-nemo-or-k.txt",
+      "folder": "02-type-of-animal-that-talks-in-the-lion-king-finding-nemo-or-k",
+      "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+      "answers": 85
+    },
+    {
+      "round": 3,
+      "file": "03-brown-or-black-sauce-dip-or-condiment.txt",
+      "folder": "03-brown-or-black-sauce-dip-or-condiment",
+      "prompt": "Name a brown or black sauce, dip, or condiment",
+      "answers": 676
+    },
+    {
+      "round": 4,
+      "file": "04-country-that-starts-and-ends-with-a-consonant-y-counts.txt",
+      "folder": "04-country-that-starts-and-ends-with-a-consonant-y-counts",
+      "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+      "answers": 68
+    },
+    {
+      "round": 5,
+      "file": "05-object-with-a-hinge.txt",
+      "folder": "05-object-with-a-hinge",
+      "prompt": "Name an object with a hinge",
+      "answers": 2845
+    },
+    {
+      "round": 6,
+      "file": "06-sport-or-event-scored-by-height-distance-or-accuracy-scoring.txt",
+      "folder": "06-sport-or-event-scored-by-height-distance-or-accuracy-scoring",
+      "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+      "answers": 711
+    },
+    {
+      "round": 7,
+      "file": "07-name-something-a-chat-app-lets-you-do-to-a-message-before-or.txt",
+      "folder": "07-name-something-a-chat-app-lets-you-do-to-a-message-before-or",
+      "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+      "answers": 366
+    }
+  ],
+  "generated_at": "2026-12-13T07:11:31.319Z"
+}

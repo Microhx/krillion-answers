@@ -1,0 +1,13 @@
+{
+  "prompt": "Name an object with a hinge",
+  "category": "Objects, Tools & Materials",
+  "round": 5,
+  "answers": 2845,
+  "tiers": {
+    "krillion": 2679,
+    "deepcut": 132,
+    "rare": 28,
+    "schooler": 5,
+    "tooclever": 1
+  }
+}

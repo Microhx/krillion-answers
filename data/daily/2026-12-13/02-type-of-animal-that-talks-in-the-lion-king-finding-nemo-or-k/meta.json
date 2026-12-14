@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+  "category": "Animals & Nature",
+  "round": 2,
+  "answers": 85,
+  "tiers": {
+    "krillion": 14,
+    "deepcut": 21,
+    "rare": 31,
+    "schooler": 18,
+    "tooclever": 1
+  }
+}

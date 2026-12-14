@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+  "category": "Sports & Games",
+  "round": 6,
+  "answers": 711,
+  "tiers": {
+    "krillion": 654,
+    "deepcut": 35,
+    "rare": 9,
+    "schooler": 8,
+    "tooclever": 5
+  }
+}

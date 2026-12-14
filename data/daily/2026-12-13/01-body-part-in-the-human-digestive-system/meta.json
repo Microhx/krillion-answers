@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a body part in the human digestive system",
+  "category": "Body, Health & Medicine",
+  "round": 1,
+  "answers": 812,
+  "tiers": {
+    "krillion": 754,
+    "deepcut": 29,
+    "rare": 15,
+    "schooler": 9,
+    "tooclever": 5
+  }
+}

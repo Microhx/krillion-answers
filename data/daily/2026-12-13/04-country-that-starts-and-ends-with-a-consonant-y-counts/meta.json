@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 68,
+  "tiers": {
+    "krillion": 1,
+    "deepcut": 8,
+    "rare": 42,
+    "schooler": 16,
+    "tooclever": 1
+  }
+}

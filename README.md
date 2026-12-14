@@ -89,10 +89,11 @@ Every Daily Dive, newest first. Each link opens that date's folder on GitHub,
 where every prompt has both a `.txt` file and a folder of its own.
 
 <!-- daily-index:start -->
-150 dates · 2,945,456 answers. Newest first.
+151 dates · 2,951,019 answers. Newest first.
 
 | Date | Prompts | Answers |
 |---|---:|---:|
+| [2026-12-13](data/daily/2026-12-13/) | 7 | 5,563 |
 | [2026-12-12](data/daily/2026-12-12/) | 7 | 20,068 |
 | [2026-12-11](data/daily/2026-12-11/) | 7 | 13,807 |
 | [2026-12-10](data/daily/2026-12-10/) | 7 | 17,678 |
