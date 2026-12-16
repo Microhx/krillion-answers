@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a fictional restaurant, café, or bar",
+  "category": "Other / Abstract",
+  "round": 6,
+  "answers": 3185,
+  "tiers": {
+    "krillion": 3041,
+    "deepcut": 108,
+    "rare": 28,
+    "schooler": 7,
+    "tooclever": 1
+  }
+}

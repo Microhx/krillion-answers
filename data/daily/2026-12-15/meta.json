@@ -1,0 +1,65 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-15",
+  "rounds": 7,
+  "answers": 16867,
+  "categories": {
+    "Objects, Tools & Materials": 2,
+    "People & Entertainment": 1,
+    "Other / Abstract": 2,
+    "Words, Language & Numbers": 1,
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-name-something-designed-to-spray-water.txt",
+      "folder": "01-name-something-designed-to-spray-water",
+      "prompt": "Name something designed to spray water",
+      "answers": 393
+    },
+    {
+      "round": 2,
+      "file": "02-movie-where-the-main-character-is-female-1-000-imdb-votes.txt",
+      "folder": "02-movie-where-the-main-character-is-female-1-000-imdb-votes",
+      "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+      "answers": 6115
+    },
+    {
+      "round": 3,
+      "file": "03-way-to-move-on-foot.txt",
+      "folder": "03-way-to-move-on-foot",
+      "prompt": "Name a way to move on foot",
+      "answers": 603
+    },
+    {
+      "round": 4,
+      "file": "04-real-spoken-language-that-doesn-t-end-in-an-ish-or-ese.txt",
+      "folder": "04-real-spoken-language-that-doesn-t-end-in-an-ish-or-ese",
+      "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+      "answers": 2244
+    },
+    {
+      "round": 5,
+      "file": "05-animal-with-spots-or-stripes.txt",
+      "folder": "05-animal-with-spots-or-stripes",
+      "prompt": "Name an animal with spots or stripes",
+      "answers": 3879
+    },
+    {
+      "round": 6,
+      "file": "06-fictional-restaurant-caf-or-bar.txt",
+      "folder": "06-fictional-restaurant-caf-or-bar",
+      "prompt": "Name a fictional restaurant, café, or bar",
+      "answers": 3185
+    },
+    {
+      "round": 7,
+      "file": "07-name-something-that-retracts.txt",
+      "folder": "07-name-something-that-retracts",
+      "prompt": "Name something that retracts",
+      "answers": 448
+    }
+  ],
+  "generated_at": "2026-12-15T05:48:55.216Z"
+}

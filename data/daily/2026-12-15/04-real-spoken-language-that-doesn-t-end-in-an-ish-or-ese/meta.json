@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+  "category": "Words, Language & Numbers",
+  "round": 4,
+  "answers": 2244,
+  "tiers": {
+    "krillion": 2136,
+    "deepcut": 62,
+    "rare": 35,
+    "schooler": 10,
+    "tooclever": 1
+  }
+}

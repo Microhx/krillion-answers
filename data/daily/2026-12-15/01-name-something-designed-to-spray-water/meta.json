@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something designed to spray water",
+  "category": "Objects, Tools & Materials",
+  "round": 1,
+  "answers": 393,
+  "tiers": {
+    "krillion": 316,
+    "deepcut": 40,
+    "rare": 24,
+    "schooler": 10,
+    "tooclever": 3
+  }
+}

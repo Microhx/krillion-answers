@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an animal with spots or stripes",
+  "category": "Animals & Nature",
+  "round": 5,
+  "answers": 3879,
+  "tiers": {
+    "krillion": 3701,
+    "deepcut": 134,
+    "rare": 39,
+    "schooler": 5
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+  "category": "People & Entertainment",
+  "round": 2,
+  "answers": 6115,
+  "tiers": {
+    "krillion": 5909,
+    "deepcut": 188,
+    "rare": 17,
+    "schooler": 1
+  }
+}
