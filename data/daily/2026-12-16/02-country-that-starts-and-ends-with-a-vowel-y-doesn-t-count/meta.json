@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 19,
+  "tiers": {
+    "rare": 1,
+    "schooler": 13,
+    "tooclever": 5
+  }
+}

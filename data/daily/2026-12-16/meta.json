@@ -1,0 +1,64 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-16",
+  "rounds": 7,
+  "answers": 5907,
+  "categories": {
+    "Objects, Tools & Materials": 3,
+    "Country / Geography / Places": 1,
+    "Body, Health & Medicine": 1,
+    "Sports & Games": 2
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-name-something-you-wear-on-your-head.txt",
+      "folder": "01-name-something-you-wear-on-your-head",
+      "prompt": "Name something you wear on your head",
+      "answers": 1468
+    },
+    {
+      "round": 2,
+      "file": "02-country-that-starts-and-ends-with-a-vowel-y-doesn-t-count.txt",
+      "folder": "02-country-that-starts-and-ends-with-a-vowel-y-doesn-t-count",
+      "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
+      "answers": 19
+    },
+    {
+      "round": 3,
+      "file": "03-name-something-round-with-a-hole-through-the-middle.txt",
+      "folder": "03-name-something-round-with-a-hole-through-the-middle",
+      "prompt": "Name something round with a hole through the middle",
+      "answers": 1357
+    },
+    {
+      "round": 4,
+      "file": "04-illness-you-can-catch-from-another-person.txt",
+      "folder": "04-illness-you-can-catch-from-another-person",
+      "prompt": "Name an illness you can catch from another person",
+      "answers": 180
+    },
+    {
+      "round": 5,
+      "file": "05-video-game-where-you-can-fish.txt",
+      "folder": "05-video-game-where-you-can-fish",
+      "prompt": "Name a video game where you can fish",
+      "answers": 1752
+    },
+    {
+      "round": 6,
+      "file": "06-name-something-man-made-built-to-fly-or-float-in-the-air-exc.txt",
+      "folder": "06-name-something-man-made-built-to-fly-or-float-in-the-air-exc",
+      "prompt": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
+      "answers": 476
+    },
+    {
+      "round": 7,
+      "file": "07-sport-whose-main-competitive-format-is-one-on-one.txt",
+      "folder": "07-sport-whose-main-competitive-format-is-one-on-one",
+      "prompt": "Name a sport whose main competitive format is one-on-one",
+      "answers": 655
+    }
+  ],
+  "generated_at": "2026-12-16T05:37:13.187Z"
+}

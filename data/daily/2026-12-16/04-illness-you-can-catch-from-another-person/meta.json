@@ -1,0 +1,13 @@
+{
+  "prompt": "Name an illness you can catch from another person",
+  "category": "Body, Health & Medicine",
+  "round": 4,
+  "answers": 180,
+  "tiers": {
+    "krillion": 94,
+    "deepcut": 41,
+    "rare": 32,
+    "schooler": 11,
+    "tooclever": 2
+  }
+}

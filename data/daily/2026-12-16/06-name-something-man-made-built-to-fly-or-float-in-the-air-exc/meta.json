@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
+  "category": "Objects, Tools & Materials",
+  "round": 6,
+  "answers": 476,
+  "tiers": {
+    "krillion": 411,
+    "deepcut": 38,
+    "rare": 15,
+    "schooler": 7,
+    "tooclever": 5
+  }
+}

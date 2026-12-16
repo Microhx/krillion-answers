@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a sport whose main competitive format is one-on-one",
+  "category": "Sports & Games",
+  "round": 7,
+  "answers": 655,
+  "tiers": {
+    "krillion": 555,
+    "deepcut": 61,
+    "rare": 28,
+    "schooler": 8,
+    "tooclever": 3
+  }
+}
