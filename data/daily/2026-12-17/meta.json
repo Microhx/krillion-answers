@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-17",
+  "rounds": 7,
+  "answers": 3727,
+  "categories": {
+    "People & Entertainment": 1,
+    "Objects, Tools & Materials": 2,
+    "Country / Geography / Places": 1,
+    "Food & Drink": 1,
+    "Other / Abstract": 1,
+    "Sports & Games": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-movie-with-aliens-in-it-1-000-imdb-votes.txt",
+      "folder": "01-movie-with-aliens-in-it-1-000-imdb-votes",
+      "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+      "answers": 647
+    },
+    {
+      "round": 2,
+      "file": "02-name-something-that-s-naturally-pink.txt",
+      "folder": "02-name-something-that-s-naturally-pink",
+      "prompt": "Name something that’s naturally pink",
+      "answers": 496
+    },
+    {
+      "round": 3,
+      "file": "03-city-or-town-that-starts-with-b.txt",
+      "folder": "03-city-or-town-that-starts-with-b",
+      "prompt": "Name a city or town that starts with B",
+      "answers": 2086
+    },
+    {
+      "round": 4,
+      "file": "04-name-something-that-gets-shorter-as-you-use-it-up-no-food.txt",
+      "folder": "04-name-something-that-gets-shorter-as-you-use-it-up-no-food",
+      "prompt": "Name something that gets shorter as you use it up (no food)",
+      "answers": 247
+    },
+    {
+      "round": 5,
+      "file": "05-one-word-food-or-drink-that-ends-in-i.txt",
+      "folder": "05-one-word-food-or-drink-that-ends-in-i",
+      "prompt": "Name a one-word food or drink that ends in I",
+      "answers": 202
+    },
+    {
+      "round": 6,
+      "file": "06-type-of-artwork.txt",
+      "folder": "06-type-of-artwork",
+      "prompt": "Name a type of artwork",
+      "answers": 47
+    },
+    {
+      "round": 7,
+      "file": "07-player-statistic-in-soccer-basketball-cricket-baseball-rugby.txt",
+      "folder": "07-player-statistic-in-soccer-basketball-cricket-baseball-rugby",
+      "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+      "answers": 2
+    }
+  ],
+  "generated_at": "2026-12-18T07:36:14.750Z"
+}

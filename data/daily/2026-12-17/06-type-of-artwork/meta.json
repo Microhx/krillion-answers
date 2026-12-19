@@ -1,0 +1,10 @@
+{
+  "prompt": "Name a type of artwork",
+  "category": "Other / Abstract",
+  "round": 6,
+  "answers": 47,
+  "tiers": {
+    "rare": 42,
+    "schooler": 5
+  }
+}

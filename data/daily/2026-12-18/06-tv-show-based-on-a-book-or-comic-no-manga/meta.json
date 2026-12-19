@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a TV show based on a book or comic (no manga)",
+  "category": "People & Entertainment",
+  "round": 6,
+  "answers": 4157,
+  "tiers": {
+    "krillion": 3983,
+    "deepcut": 132,
+    "rare": 36,
+    "schooler": 6
+  }
+}

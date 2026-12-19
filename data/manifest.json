@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:37:13.187Z",
+  "generated_at": "2026-12-18T07:36:14.750Z",
   "source": "Krillion public reveal data",
   "includes_quips": false,
   "totals": {
-    "prompts": 1105,
-    "answers": 2982235,
-    "games": 158,
-    "files": 4578
+    "prompts": 1119,
+    "answers": 3001273,
+    "games": 160,
+    "files": 4636
   },
   "files": {
     "jsonl_gz": {
-      "bytes": 23935054,
-      "sha256": "b1185d6d9e213b2a9bddeb3f117a5465378347667fbc82fa9d9ed9a4561ce3f2"
+      "bytes": 24111371,
+      "sha256": "0512aa96392e5e2ea0adbf06695fe258c935ababbc0e42eeaec3018d69b6f42b"
     },
     "csv_gz": {
-      "bytes": 22798409,
-      "sha256": "31e1911af93763ecb2bca59b6d6009d1f7450e2e395293ff81e480d80ea811c0"
+      "bytes": 22966966,
+      "sha256": "90b562bc3ec1c7e3552ca49e98af542895de655fd6959b1fd91d2c1fa8b73a34"
     }
   }
 }

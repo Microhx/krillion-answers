@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+  "category": "Food & Drink",
+  "round": 3,
+  "answers": 869,
+  "tiers": {
+    "krillion": 641,
+    "deepcut": 180,
+    "rare": 44,
+    "schooler": 4
+  }
+}

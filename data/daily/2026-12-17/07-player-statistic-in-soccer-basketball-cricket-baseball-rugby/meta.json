@@ -1,0 +1,9 @@
+{
+  "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+  "category": "Sports & Games",
+  "round": 7,
+  "answers": 2,
+  "tiers": {
+    "plankton": 2
+  }
+}

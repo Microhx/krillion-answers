@@ -1,0 +1,14 @@
+{
+  "prompt": "Name a fruit with a four- or five-letter name",
+  "category": "Words, Language & Numbers",
+  "round": 7,
+  "answers": 1932,
+  "tiers": {
+    "krillion": 1878,
+    "deepcut": 29,
+    "rare": 16,
+    "schooler": 3,
+    "tooclever": 5,
+    "plankton": 1
+  }
+}

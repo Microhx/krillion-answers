@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something that’s naturally pink",
+  "category": "Objects, Tools & Materials",
+  "round": 2,
+  "answers": 496,
+  "tiers": {
+    "krillion": 379,
+    "deepcut": 79,
+    "rare": 31,
+    "schooler": 6,
+    "plankton": 1
+  }
+}

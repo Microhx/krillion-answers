@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+  "category": "Brands / Companies / Apps",
+  "round": 5,
+  "answers": 5476,
+  "tiers": {
+    "krillion": 5317,
+    "deepcut": 123,
+    "rare": 32,
+    "schooler": 4
+  }
+}

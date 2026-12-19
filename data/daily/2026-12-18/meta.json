@@ -1,0 +1,67 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-18",
+  "rounds": 7,
+  "answers": 15311,
+  "categories": {
+    "Work, Money & Society": 1,
+    "Other / Abstract": 1,
+    "Food & Drink": 1,
+    "Country / Geography / Places": 1,
+    "Brands / Companies / Apps": 1,
+    "People & Entertainment": 1,
+    "Words, Language & Numbers": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-job-where-you-perform-for-a-live-audience.txt",
+      "folder": "01-job-where-you-perform-for-a-live-audience",
+      "prompt": "Name a job where you perform for a live audience",
+      "answers": 1232
+    },
+    {
+      "round": 2,
+      "file": "02-fictional-monkey-ape-or-other-non-human-primate.txt",
+      "folder": "02-fictional-monkey-ape-or-other-non-human-primate",
+      "prompt": "Name a fictional monkey, ape, or other non-human primate",
+      "answers": 1593
+    },
+    {
+      "round": 3,
+      "file": "03-ingredient-you-can-add-to-a-subway-sandwich-chipotle-bowl-or.txt",
+      "folder": "03-ingredient-you-can-add-to-a-subway-sandwich-chipotle-bowl-or",
+      "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+      "answers": 869
+    },
+    {
+      "round": 4,
+      "file": "04-country-with-exactly-two-a-s-in-its-name.txt",
+      "folder": "04-country-with-exactly-two-a-s-in-its-name",
+      "prompt": "Name a country with exactly two A’s in its name",
+      "answers": 52
+    },
+    {
+      "round": 5,
+      "file": "05-handbag-or-jewelry-brand-watches-don-t-count-as-jewelry.txt",
+      "folder": "05-handbag-or-jewelry-brand-watches-don-t-count-as-jewelry",
+      "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+      "answers": 5476
+    },
+    {
+      "round": 6,
+      "file": "06-tv-show-based-on-a-book-or-comic-no-manga.txt",
+      "folder": "06-tv-show-based-on-a-book-or-comic-no-manga",
+      "prompt": "Name a TV show based on a book or comic (no manga)",
+      "answers": 4157
+    },
+    {
+      "round": 7,
+      "file": "07-fruit-with-a-four-or-five-letter-name.txt",
+      "folder": "07-fruit-with-a-four-or-five-letter-name",
+      "prompt": "Name a fruit with a four- or five-letter name",
+      "answers": 1932
+    }
+  ],
+  "generated_at": "2026-12-18T07:36:14.750Z"
+}

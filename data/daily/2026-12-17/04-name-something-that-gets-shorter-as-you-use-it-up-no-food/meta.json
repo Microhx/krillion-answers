@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something that gets shorter as you use it up (no food)",
+  "category": "Objects, Tools & Materials",
+  "round": 4,
+  "answers": 247,
+  "tiers": {
+    "krillion": 129,
+    "deepcut": 78,
+    "rare": 27,
+    "schooler": 9,
+    "tooclever": 4
+  }
+}

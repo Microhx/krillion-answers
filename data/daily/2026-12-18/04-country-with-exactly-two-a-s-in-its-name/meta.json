@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a country with exactly two A’s in its name",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 52,
+  "tiers": {
+    "deepcut": 2,
+    "rare": 37,
+    "schooler": 9,
+    "tooclever": 4
+  }
+}

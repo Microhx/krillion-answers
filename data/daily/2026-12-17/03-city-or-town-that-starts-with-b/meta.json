@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a city or town that starts with B",
+  "category": "Country / Geography / Places",
+  "round": 3,
+  "answers": 2086,
+  "tiers": {
+    "krillion": 1883,
+    "deepcut": 183,
+    "rare": 20
+  }
+}

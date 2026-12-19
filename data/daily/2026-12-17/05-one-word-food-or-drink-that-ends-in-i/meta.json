@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a one-word food or drink that ends in I",
+  "category": "Food & Drink",
+  "round": 5,
+  "answers": 202,
+  "tiers": {
+    "deepcut": 150,
+    "rare": 45,
+    "schooler": 7
+  }
+}

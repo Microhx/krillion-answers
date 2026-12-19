@@ -1,0 +1,14 @@
+{
+  "prompt": "Name a fictional monkey, ape, or other non-human primate",
+  "category": "Other / Abstract",
+  "round": 2,
+  "answers": 1593,
+  "tiers": {
+    "krillion": 1479,
+    "deepcut": 90,
+    "rare": 17,
+    "schooler": 4,
+    "tooclever": 2,
+    "plankton": 1
+  }
+}

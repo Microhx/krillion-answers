@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+  "category": "People & Entertainment",
+  "round": 1,
+  "answers": 647,
+  "tiers": {
+    "krillion": 479,
+    "deepcut": 121,
+    "rare": 39,
+    "schooler": 7,
+    "tooclever": 1
+  }
+}
