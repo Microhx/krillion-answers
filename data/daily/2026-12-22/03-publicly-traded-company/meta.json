@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a publicly traded company",
+  "category": "Brands / Companies / Apps",
+  "round": 3,
+  "answers": 17892,
+  "tiers": {
+    "krillion": 17748,
+    "deepcut": 123,
+    "rare": 19,
+    "schooler": 2
+  }
+}

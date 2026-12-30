@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a chewy candy",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 3984,
+  "tiers": {
+    "krillion": 3816,
+    "deepcut": 127,
+    "rare": 37,
+    "schooler": 3,
+    "tooclever": 1
+  }
+}

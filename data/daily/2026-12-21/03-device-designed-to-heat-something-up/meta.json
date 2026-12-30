@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a device designed to heat something up",
+  "category": "Objects, Tools & Materials",
+  "round": 3,
+  "answers": 2197,
+  "tiers": {
+    "krillion": 2042,
+    "deepcut": 110,
+    "rare": 38,
+    "schooler": 6,
+    "tooclever": 1
+  }
+}

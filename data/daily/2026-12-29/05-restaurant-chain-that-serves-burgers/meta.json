@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a restaurant chain that serves burgers",
+  "category": "Brands / Companies / Apps",
+  "round": 5,
+  "answers": 10606,
+  "tiers": {
+    "krillion": 10457,
+    "deepcut": 112,
+    "rare": 36,
+    "schooler": 1
+  }
+}

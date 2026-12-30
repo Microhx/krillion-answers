@@ -1,0 +1,64 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-21",
+  "rounds": 7,
+  "answers": 16981,
+  "categories": {
+    "Objects, Tools & Materials": 3,
+    "Work, Money & Society": 2,
+    "Country / Geography / Places": 1,
+    "People & Entertainment": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-name-something-you-pick-up-by-its-handle.txt",
+      "folder": "01-name-something-you-pick-up-by-its-handle",
+      "prompt": "Name something you pick up by its handle",
+      "answers": 3639
+    },
+    {
+      "round": 2,
+      "file": "02-job-that-ends-in-ist.txt",
+      "folder": "02-job-that-ends-in-ist",
+      "prompt": "Name a job that ends in -ist",
+      "answers": 4494
+    },
+    {
+      "round": 3,
+      "file": "03-device-designed-to-heat-something-up.txt",
+      "folder": "03-device-designed-to-heat-something-up",
+      "prompt": "Name a device designed to heat something up",
+      "answers": 2197
+    },
+    {
+      "round": 4,
+      "file": "04-country-that-ranks-in-its-continent-s-top-5-by-population.txt",
+      "folder": "04-country-that-ranks-in-its-continent-s-top-5-by-population",
+      "prompt": "Name a country that ranks in its continent’s top 5 by population",
+      "answers": 30
+    },
+    {
+      "round": 5,
+      "file": "05-playing-position-in-any-professional-sport-playing-styles-do.txt",
+      "folder": "05-playing-position-in-any-professional-sport-playing-styles-do",
+      "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+      "answers": 718
+    },
+    {
+      "round": 6,
+      "file": "06-name-something-you-fill-with-water-before-using-it.txt",
+      "folder": "06-name-something-you-fill-with-water-before-using-it",
+      "prompt": "Name something you fill with water before using it",
+      "answers": 1438
+    },
+    {
+      "round": 7,
+      "file": "07-movie-where-the-main-character-s-name-is-in-the-title-1-000.txt",
+      "folder": "07-movie-where-the-main-character-s-name-is-in-the-title-1-000",
+      "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+      "answers": 4465
+    }
+  ],
+  "generated_at": "2026-12-29T09:19:11.642Z"
+}

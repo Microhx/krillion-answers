@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-23",
+  "rounds": 7,
+  "answers": 27178,
+  "categories": {
+    "People & Entertainment": 2,
+    "Objects, Tools & Materials": 1,
+    "Country / Geography / Places": 1,
+    "Other / Abstract": 1,
+    "Words, Language & Numbers": 1,
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-christmas-song-or-carol.txt",
+      "folder": "01-christmas-song-or-carol",
+      "prompt": "Name a Christmas song or carol",
+      "answers": 9073
+    },
+    {
+      "round": 2,
+      "file": "02-name-something-you-trim.txt",
+      "folder": "02-name-something-you-trim",
+      "prompt": "Name something you trim",
+      "answers": 5002
+    },
+    {
+      "round": 3,
+      "file": "03-country-that-has-a-coastline-and-isn-t-an-island-nation.txt",
+      "folder": "03-country-that-has-a-coastline-and-isn-t-an-island-nation",
+      "prompt": "Name a country that has a coastline and isn’t an island nation",
+      "answers": 105
+    },
+    {
+      "round": 4,
+      "file": "04-kind-of-bar-any-meaning-like-a-chocolate-bar-or-a-salad-bar.txt",
+      "folder": "04-kind-of-bar-any-meaning-like-a-chocolate-bar-or-a-salad-bar",
+      "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+      "answers": 7136
+    },
+    {
+      "round": 5,
+      "file": "05-tv-show-where-the-main-character-is-female-1-000-imdb-votes.txt",
+      "folder": "05-tv-show-where-the-main-character-is-female-1-000-imdb-votes",
+      "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+      "answers": 3398
+    },
+    {
+      "round": 6,
+      "file": "06-word-for-someone-in-a-particular-age-group-like-toddler.txt",
+      "folder": "06-word-for-someone-in-a-particular-age-group-like-toddler",
+      "prompt": "Name a word for someone in a particular age group (like toddler)",
+      "answers": 1096
+    },
+    {
+      "round": 7,
+      "file": "07-name-something-animals-can-do-that-people-can-t-natural-abil.txt",
+      "folder": "07-name-something-animals-can-do-that-people-can-t-natural-abil",
+      "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+      "answers": 1368
+    }
+  ],
+  "generated_at": "2026-12-29T09:19:11.642Z"
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a chemical element with 7 or more letters",
+  "category": "Science, Space & Tech",
+  "round": 6,
+  "answers": 92,
+  "tiers": {
+    "krillion": 9,
+    "deepcut": 36,
+    "rare": 29,
+    "schooler": 17,
+    "tooclever": 1
+  }
+}

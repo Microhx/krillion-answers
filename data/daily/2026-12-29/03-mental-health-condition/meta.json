@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a mental health condition",
+  "category": "Body, Health & Medicine",
+  "round": 3,
+  "answers": 1729,
+  "tiers": {
+    "krillion": 1622,
+    "deepcut": 62,
+    "rare": 33,
+    "schooler": 10,
+    "tooclever": 2
+  }
+}

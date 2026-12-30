@@ -1,0 +1,12 @@
+{
+  "prompt": "Name something you apply with a brush",
+  "category": "Objects, Tools & Materials",
+  "round": 5,
+  "answers": 3095,
+  "tiers": {
+    "krillion": 2944,
+    "deepcut": 100,
+    "rare": 47,
+    "schooler": 4
+  }
+}

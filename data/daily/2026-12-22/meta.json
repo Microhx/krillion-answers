@@ -1,0 +1,67 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-22",
+  "rounds": 7,
+  "answers": 59560,
+  "categories": {
+    "Food & Drink": 1,
+    "Other / Abstract": 1,
+    "Brands / Companies / Apps": 1,
+    "Animals & Nature": 1,
+    "People & Entertainment": 1,
+    "Objects, Tools & Materials": 1,
+    "Country / Geography / Places": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-dessert-with-a-one-word-name.txt",
+      "folder": "01-dessert-with-a-one-word-name",
+      "prompt": "Name a dessert with a one-word name",
+      "answers": 6280
+    },
+    {
+      "round": 2,
+      "file": "02-fictional-couple-like-romeo-and-juliet.txt",
+      "folder": "02-fictional-couple-like-romeo-and-juliet",
+      "prompt": "Name a fictional couple (like Romeo and Juliet)",
+      "answers": 19107
+    },
+    {
+      "round": 3,
+      "file": "03-publicly-traded-company.txt",
+      "folder": "03-publicly-traded-company",
+      "prompt": "Name a publicly traded company",
+      "answers": 17892
+    },
+    {
+      "round": 4,
+      "file": "04-living-bird-smaller-than-a-chicken.txt",
+      "folder": "04-living-bird-smaller-than-a-chicken",
+      "prompt": "Name a living bird smaller than a chicken",
+      "answers": 4482
+    },
+    {
+      "round": 5,
+      "file": "05-tv-show-where-the-main-character-is-a-teenager-1-000-imdb-vo.txt",
+      "folder": "05-tv-show-where-the-main-character-is-a-teenager-1-000-imdb-vo",
+      "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+      "answers": 2261
+    },
+    {
+      "round": 6,
+      "file": "06-name-something-that-has-layers.txt",
+      "folder": "06-name-something-that-has-layers",
+      "prompt": "Name something that has layers",
+      "answers": 9438
+    },
+    {
+      "round": 7,
+      "file": "07-name-one-of-the-world-s-100-most-populous-cities-by-the-un.txt",
+      "folder": "07-name-one-of-the-world-s-100-most-populous-cities-by-the-un",
+      "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+      "answers": 100
+    }
+  ],
+  "generated_at": "2026-12-29T09:19:11.642Z"
+}

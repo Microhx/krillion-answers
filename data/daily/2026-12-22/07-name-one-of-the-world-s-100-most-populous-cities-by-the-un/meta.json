@@ -1,0 +1,13 @@
+{
+  "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+  "category": "Country / Geography / Places",
+  "round": 7,
+  "answers": 100,
+  "tiers": {
+    "krillion": 16,
+    "deepcut": 30,
+    "rare": 37,
+    "schooler": 16,
+    "tooclever": 1
+  }
+}

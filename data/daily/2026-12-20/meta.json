@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-20",
+  "rounds": 7,
+  "answers": 45457,
+  "categories": {
+    "Food & Drink": 1,
+    "Brands / Companies / Apps": 2,
+    "Sports & Games": 1,
+    "Country / Geography / Places": 1,
+    "Objects, Tools & Materials": 1,
+    "Words, Language & Numbers": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-seafood-dish.txt",
+      "folder": "01-seafood-dish",
+      "prompt": "Name a seafood dish",
+      "answers": 11839
+    },
+    {
+      "round": 2,
+      "file": "02-app-with-green-in-its-icon.txt",
+      "folder": "02-app-with-green-in-its-icon",
+      "prompt": "Name an app with green in its icon",
+      "answers": 14479
+    },
+    {
+      "round": 3,
+      "file": "03-sport-played-with-a-ball-smaller-than-a-soccer-ball.txt",
+      "folder": "03-sport-played-with-a-ball-smaller-than-a-soccer-ball",
+      "prompt": "Name a sport played with a ball smaller than a soccer ball",
+      "answers": 737
+    },
+    {
+      "round": 4,
+      "file": "04-city-or-town-in-canada-australia-or-new-zealand.txt",
+      "folder": "04-city-or-town-in-canada-australia-or-new-zealand",
+      "prompt": "Name a city or town in Canada, Australia or New Zealand",
+      "answers": 8228
+    },
+    {
+      "round": 5,
+      "file": "05-name-something-designed-to-be-used-once-and-thrown-away.txt",
+      "folder": "05-name-something-designed-to-be-used-once-and-thrown-away",
+      "prompt": "Name something designed to be used once and thrown away",
+      "answers": 3988
+    },
+    {
+      "round": 6,
+      "file": "06-real-world-spoken-language-that-starts-with-a-vowel.txt",
+      "folder": "06-real-world-spoken-language-that-starts-with-a-vowel",
+      "prompt": "Name a real-world spoken language that starts with a vowel",
+      "answers": 1290
+    },
+    {
+      "round": 7,
+      "file": "07-app-or-product-by-google-microsoft-or-adobe.txt",
+      "folder": "07-app-or-product-by-google-microsoft-or-adobe",
+      "prompt": "Name an app or product by Google, Microsoft or Adobe",
+      "answers": 4896
+    }
+  ],
+  "generated_at": "2026-12-29T09:19:11.642Z"
+}

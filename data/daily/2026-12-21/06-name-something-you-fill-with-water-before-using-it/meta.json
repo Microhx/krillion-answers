@@ -1,0 +1,12 @@
+{
+  "prompt": "Name something you fill with water before using it",
+  "category": "Objects, Tools & Materials",
+  "round": 6,
+  "answers": 1438,
+  "tiers": {
+    "krillion": 1288,
+    "deepcut": 107,
+    "rare": 32,
+    "schooler": 11
+  }
+}

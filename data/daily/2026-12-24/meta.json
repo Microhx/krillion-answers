@@ -1,0 +1,67 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-24",
+  "rounds": 7,
+  "answers": 31979,
+  "categories": {
+    "Food & Drink": 1,
+    "Sports & Games": 1,
+    "Body, Health & Medicine": 1,
+    "People & Entertainment": 1,
+    "Objects, Tools & Materials": 1,
+    "Other / Abstract": 1,
+    "Brands / Companies / Apps": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-chewy-candy.txt",
+      "folder": "01-chewy-candy",
+      "prompt": "Name a chewy candy",
+      "answers": 3984
+    },
+    {
+      "round": 2,
+      "file": "02-sport-that-ends-in-ing.txt",
+      "folder": "02-sport-that-ends-in-ing",
+      "prompt": "Name a sport that ends in -ing",
+      "answers": 2483
+    },
+    {
+      "round": 3,
+      "file": "03-room-or-area-in-a-hospital.txt",
+      "folder": "03-room-or-area-in-a-hospital",
+      "prompt": "Name a room or area in a hospital",
+      "answers": 2093
+    },
+    {
+      "round": 4,
+      "file": "04-character-who-dies-in-a-movie-released-before-2020-1-000-imd.txt",
+      "folder": "04-character-who-dies-in-a-movie-released-before-2020-1-000-imd",
+      "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+      "answers": 13719
+    },
+    {
+      "round": 5,
+      "file": "05-name-something-you-apply-with-a-brush.txt",
+      "folder": "05-name-something-you-apply-with-a-brush",
+      "prompt": "Name something you apply with a brush",
+      "answers": 3095
+    },
+    {
+      "round": 6,
+      "file": "06-place-mentioned-in-christian-islamic-jewish-or-hindu-sacred.txt",
+      "folder": "06-place-mentioned-in-christian-islamic-jewish-or-hindu-sacred",
+      "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+      "answers": 3365
+    },
+    {
+      "round": 7,
+      "file": "07-job-where-you-visit-people-s-homes-to-provide-a-service.txt",
+      "folder": "07-job-where-you-visit-people-s-homes-to-provide-a-service",
+      "prompt": "Name a job where you visit people’s homes to provide a service",
+      "answers": 3240
+    }
+  ],
+  "generated_at": "2026-12-29T09:19:11.642Z"
+}

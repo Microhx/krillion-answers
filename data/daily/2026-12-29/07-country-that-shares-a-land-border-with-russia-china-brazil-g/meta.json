@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+  "category": "Country / Geography / Places",
+  "round": 7,
+  "answers": 51,
+  "tiers": {
+    "rare": 33,
+    "schooler": 17,
+    "tooclever": 1
+  }
+}

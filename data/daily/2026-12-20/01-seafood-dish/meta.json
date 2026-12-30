@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a seafood dish",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 11839,
+  "tiers": {
+    "krillion": 11681,
+    "deepcut": 132,
+    "rare": 22,
+    "schooler": 4
+  }
+}

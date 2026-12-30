@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a Christmas song or carol",
+  "category": "People & Entertainment",
+  "round": 1,
+  "answers": 9073,
+  "tiers": {
+    "krillion": 8924,
+    "deepcut": 109,
+    "rare": 38,
+    "schooler": 2
+  }
+}

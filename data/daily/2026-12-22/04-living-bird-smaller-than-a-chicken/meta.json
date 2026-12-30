@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a living bird smaller than a chicken",
+  "category": "Animals & Nature",
+  "round": 4,
+  "answers": 4482,
+  "tiers": {
+    "krillion": 4359,
+    "deepcut": 84,
+    "rare": 29,
+    "schooler": 9,
+    "tooclever": 1
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-29",
+  "rounds": 7,
+  "answers": 67561,
+  "categories": {
+    "Objects, Tools & Materials": 1,
+    "Country / Geography / Places": 2,
+    "Body, Health & Medicine": 1,
+    "Sports & Games": 1,
+    "Brands / Companies / Apps": 1,
+    "Science, Space & Tech": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-name-something-that-gives-off-light-without-electricity.txt",
+      "folder": "01-name-something-that-gives-off-light-without-electricity",
+      "prompt": "Name something that gives off light without electricity",
+      "answers": 5766
+    },
+    {
+      "round": 2,
+      "file": "02-international-brand-based-in-europe.txt",
+      "folder": "02-international-brand-based-in-europe",
+      "prompt": "Name an international brand based in Europe",
+      "answers": 42950
+    },
+    {
+      "round": 3,
+      "file": "03-mental-health-condition.txt",
+      "folder": "03-mental-health-condition",
+      "prompt": "Name a mental health condition",
+      "answers": 1729
+    },
+    {
+      "round": 4,
+      "file": "04-pro-sports-team-with-yellow-in-its-logo.txt",
+      "folder": "04-pro-sports-team-with-yellow-in-its-logo",
+      "prompt": "Name a pro sports team with yellow in its logo",
+      "answers": 6367
+    },
+    {
+      "round": 5,
+      "file": "05-restaurant-chain-that-serves-burgers.txt",
+      "folder": "05-restaurant-chain-that-serves-burgers",
+      "prompt": "Name a restaurant chain that serves burgers",
+      "answers": 10606
+    },
+    {
+      "round": 6,
+      "file": "06-chemical-element-with-7-or-more-letters.txt",
+      "folder": "06-chemical-element-with-7-or-more-letters",
+      "prompt": "Name a chemical element with 7 or more letters",
+      "answers": 92
+    },
+    {
+      "round": 7,
+      "file": "07-country-that-shares-a-land-border-with-russia-china-brazil-g.txt",
+      "folder": "07-country-that-shares-a-land-border-with-russia-china-brazil-g",
+      "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+      "answers": 51
+    }
+  ],
+  "generated_at": "2026-12-29T09:19:11.642Z"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "Name an app or product by Google, Microsoft or Adobe",
+  "category": "Brands / Companies / Apps",
+  "round": 7,
+  "answers": 4896,
+  "tiers": {
+    "krillion": 4737,
+    "deepcut": 109,
+    "rare": 43,
+    "schooler": 7
+  }
+}

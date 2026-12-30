@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a country that ranks in its continent’s top 5 by population",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 30,
+  "tiers": {
+    "rare": 8,
+    "schooler": 20,
+    "tooclever": 2
+  }
+}

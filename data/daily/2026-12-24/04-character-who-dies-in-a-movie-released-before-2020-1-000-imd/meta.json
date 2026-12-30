@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+  "category": "People & Entertainment",
+  "round": 4,
+  "answers": 13719,
+  "tiers": {
+    "krillion": 13544,
+    "deepcut": 149,
+    "rare": 25,
+    "schooler": 1
+  }
+}

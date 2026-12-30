@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a sport played with a ball smaller than a soccer ball",
+  "category": "Sports & Games",
+  "round": 3,
+  "answers": 737,
+  "tiers": {
+    "krillion": 656,
+    "deepcut": 40,
+    "rare": 26,
+    "schooler": 14,
+    "tooclever": 1
+  }
+}

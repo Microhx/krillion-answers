@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a word for someone in a particular age group (like toddler)",
+  "category": "Words, Language & Numbers",
+  "round": 6,
+  "answers": 1096,
+  "tiers": {
+    "krillion": 998,
+    "deepcut": 56,
+    "rare": 32,
+    "schooler": 8,
+    "tooclever": 2
+  }
+}

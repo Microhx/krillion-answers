@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a sport that ends in -ing",
+  "category": "Sports & Games",
+  "round": 2,
+  "answers": 2483,
+  "tiers": {
+    "krillion": 2310,
+    "deepcut": 129,
+    "rare": 40,
+    "schooler": 2,
+    "tooclever": 2
+  }
+}

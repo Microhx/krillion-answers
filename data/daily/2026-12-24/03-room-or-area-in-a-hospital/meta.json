@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a room or area in a hospital",
+  "category": "Body, Health & Medicine",
+  "round": 3,
+  "answers": 2093,
+  "tiers": {
+    "krillion": 1917,
+    "deepcut": 136,
+    "rare": 35,
+    "schooler": 5
+  }
+}

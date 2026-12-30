@@ -1,0 +1,12 @@
+{
+  "prompt": "Name something you pick up by its handle",
+  "category": "Objects, Tools & Materials",
+  "round": 1,
+  "answers": 3639,
+  "tiers": {
+    "krillion": 3444,
+    "deepcut": 158,
+    "rare": 34,
+    "schooler": 3
+  }
+}

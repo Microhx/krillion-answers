@@ -1,0 +1,13 @@
+{
+  "prompt": "Name something you trim",
+  "category": "Objects, Tools & Materials",
+  "round": 2,
+  "answers": 5002,
+  "tiers": {
+    "krillion": 4862,
+    "deepcut": 108,
+    "rare": 28,
+    "schooler": 3,
+    "tooclever": 1
+  }
+}

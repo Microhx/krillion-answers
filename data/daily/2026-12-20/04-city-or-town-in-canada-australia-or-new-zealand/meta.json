@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a city or town in Canada, Australia or New Zealand",
+  "category": "Country / Geography / Places",
+  "round": 4,
+  "answers": 8228,
+  "tiers": {
+    "krillion": 8105,
+    "deepcut": 92,
+    "rare": 23,
+    "schooler": 8
+  }
+}

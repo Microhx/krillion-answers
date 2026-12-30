@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a dessert with a one-word name",
+  "category": "Food & Drink",
+  "round": 1,
+  "answers": 6280,
+  "tiers": {
+    "krillion": 6116,
+    "deepcut": 125,
+    "rare": 35,
+    "schooler": 3,
+    "tooclever": 1
+  }
+}

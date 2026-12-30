@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a pro sports team with yellow in its logo",
+  "category": "Sports & Games",
+  "round": 4,
+  "answers": 6367,
+  "tiers": {
+    "krillion": 6233,
+    "deepcut": 91,
+    "rare": 38,
+    "schooler": 5
+  }
+}

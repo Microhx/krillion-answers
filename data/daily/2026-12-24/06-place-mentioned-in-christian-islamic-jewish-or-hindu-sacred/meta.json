@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+  "category": "Other / Abstract",
+  "round": 6,
+  "answers": 3365,
+  "tiers": {
+    "krillion": 3233,
+    "deepcut": 90,
+    "rare": 31,
+    "schooler": 10,
+    "tooclever": 1
+  }
+}

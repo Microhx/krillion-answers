@@ -1,0 +1,11 @@
+{
+  "prompt": "Name an international brand based in Europe",
+  "category": "Country / Geography / Places",
+  "round": 2,
+  "answers": 42950,
+  "tiers": {
+    "krillion": 42806,
+    "deepcut": 123,
+    "rare": 21
+  }
+}

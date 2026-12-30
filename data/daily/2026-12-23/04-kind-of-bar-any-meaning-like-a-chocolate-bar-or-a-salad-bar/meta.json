@@ -1,0 +1,12 @@
+{
+  "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+  "category": "Other / Abstract",
+  "round": 4,
+  "answers": 7136,
+  "tiers": {
+    "krillion": 6939,
+    "deepcut": 175,
+    "rare": 20,
+    "schooler": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prompt": "Name a country that has a coastline and isn’t an island nation",
+  "category": "Country / Geography / Places",
+  "round": 3,
+  "answers": 105,
+  "tiers": {
+    "deepcut": 24,
+    "rare": 71,
+    "schooler": 10
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Name a real-world spoken language that starts with a vowel",
+  "category": "Words, Language & Numbers",
+  "round": 6,
+  "answers": 1290,
+  "tiers": {
+    "krillion": 1224,
+    "deepcut": 38,
+    "rare": 17,
+    "schooler": 7,
+    "tooclever": 4
+  }
+}
